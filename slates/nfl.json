@@ -1,23 +1,22 @@
 {
   "sport": "nfl",
   "slateId": "2026-reg-w01",
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "season": 2026,
   "seasonType": "reg",
   "week": 1,
-  "generatedAt": "2026-12-04T20:20:43.793Z",
-  "buildDurationMs": 5430,
+  "generatedAt": "2026-12-05T19:54:13.695Z",
+  "buildDurationMs": 5914,
   "gameCount": 14,
   "availability": {
     "source": "espn-injuries",
     "ok": true,
-    "fetchedAt": "2026-12-04T20:20:38Z",
+    "fetchedAt": "2026-12-05T19:54:09Z",
     "counts": {
-      "active": 253,
-      "unconfirmed": 374,
-      "questionable": 50,
-      "out": 40,
-      "doubtful": 1
+      "active": 263,
+      "unconfirmed": 376,
+      "questionable": 31,
+      "out": 49
     }
   },
   "leagueRzTdRate": 0.1924,
@@ -25,19 +24,19 @@
     "rosterYear": 2026,
     "statsYear": 2025,
     "source": "nflverse roster_2026 + depth_charts_2026",
-    "depthSnapshot": "2026-12-04T07:01:00Z",
+    "depthSnapshot": "2026-12-05T07:00:59Z",
     "dataConfidence": {
-      "full": 424,
+      "full": 425,
       "rookie": 130,
       "no-history": 164
     },
     "blend": {
-      "full": 482,
+      "full": 483,
       "rookie": 155,
       "noHistory": 180,
-      "teamChanged": 197,
-      "departed": 18,
-      "ranked": 792
+      "teamChanged": 199,
+      "departed": 17,
+      "ranked": 793
     }
   },
   "sources": {
@@ -54,9 +53,9 @@
     "carryover: a traded player's 2025 rate travels with him; his 2026 opportunity is captured by depth rank, not by his old team's usage",
     "rz-defense: opponent red-zone TD rate allowed is a 2025 signal, tempered by rzDefWeight=0.6",
     "odds/inactives: Live injury/inactive status comes from the ESPN league-wide injuries endpoint (nflverse's injury feed has no data after 2024). OUT/IR/suspended players are zeroed and flagged; questionable/doubtful are discounted. Per-game official inactives (T-90) and OpticOdds ATD markets are still a follow-up.",
-    "roster2026: 3093 rows, 817 skill players on 32 teams (147 RET/CUT dropped)",
-    "depth2026: 872148 rows, 792 players ranked, latest snapshot 2026-12-04T07:01:00Z",
-    "availability: 800 ESPN injury entries (800 with ids), as of 2026-12-04T20:20:38Z",
+    "roster2026: 3093 rows, 818 skill players on 32 teams (146 RET/CUT dropped)",
+    "depth2026: 874535 rows, 793 players ranked, latest snapshot 2026-12-05T07:00:59Z",
+    "availability: 800 ESPN injury entries (800 with ids), as of 2026-12-05T19:54:09Z",
     "roster: 3138 rows, 732 skill players",
     "snap_counts: 26614 rows, 5946 matched",
     "pbp: 48772 rows, 1235 TDs + 4579 RZ plays matched",
@@ -562,10 +561,10 @@
               "dataConfidence": "full",
               "isRookie": false,
               "availability": {
-                "status": "unconfirmed",
-                "statusRaw": null,
-                "detail": null,
-                "note": null,
+                "status": "active",
+                "statusRaw": "Active",
+                "detail": "active",
+                "note": "Parkinson hauled in all four of his targets for 29 yards in Thursday's loss to the Chiefs.",
                 "factor": 1
               },
               "inputs": {
@@ -621,7 +620,7 @@
                 "status": "active",
                 "statusRaw": "Active",
                 "detail": "active",
-                "note": "Daniels did not draw a target or log a touch Wednesday in a 26-13 win against the Packers.",
+                "note": "Daniels failed to bring in either of his two targets during the Rams' 17-10 loss to the Chiefs on Thursday.",
                 "factor": 1
               },
               "inputs": {
@@ -633,6 +632,62 @@
                 "roleFactor": 0.9,
                 "roleSource": "depth-2026",
                 "historyFactor": 0.92,
+                "oppRzDefIndex": 0.968,
+                "oppRzDefFactor": 0.981,
+                "oppRzTdRateAllowed": 0.1862,
+                "sampleYear": 2025,
+                "rosterYear": 2026
+              },
+              "oddsAvailable": false
+            }
+          }
+        },
+        {
+          "gsisId": "00-0031381",
+          "espnId": "16800",
+          "name": "Davante Adams",
+          "team": "LA",
+          "position": "WR",
+          "depth": "WR",
+          "jersey": "17",
+          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/tdzluk4xau3arxqk9zsl",
+          "depthRank": 6,
+          "yearsExp": 12,
+          "isRookie": false,
+          "prevTeam": "LA",
+          "teamChanged": false,
+          "stats": {
+            "snapShare": 0.714,
+            "gamesPlayed": 14,
+            "rzTargets": 32,
+            "rzCarries": 0,
+            "tds": 14,
+            "statsSeason": 2025
+          },
+          "opponent": "KC",
+          "props": {
+            "atd": {
+              "probability": 0.1588,
+              "grade": "D",
+              "gradeLabel": "Fade",
+              "dataConfidence": "full",
+              "isRookie": false,
+              "availability": {
+                "status": "unconfirmed",
+                "statusRaw": null,
+                "detail": null,
+                "note": null,
+                "factor": 1
+              },
+              "inputs": {
+                "tdRate": 1,
+                "rzPerGame": 2.29,
+                "snapShare": 0.714,
+                "gamesPlayed": 14,
+                "depthRank": 6,
+                "roleFactor": 0.22,
+                "roleSource": "depth-2026",
+                "historyFactor": 1,
                 "oppRzDefIndex": 0.968,
                 "oppRzDefFactor": 0.981,
                 "oppRzTdRateAllowed": 0.1862,
@@ -842,10 +897,10 @@
               "dataConfidence": "full",
               "isRookie": false,
               "availability": {
-                "status": "unconfirmed",
-                "statusRaw": null,
-                "detail": null,
-                "note": null,
+                "status": "active",
+                "statusRaw": "Active",
+                "detail": "active",
+                "note": "Mumpfield caught three of four targets for 33 yards in Thursday's Week 13 loss to Kansas City.",
                 "factor": 1
               },
               "inputs": {
@@ -898,10 +953,10 @@
               "dataConfidence": "no-history",
               "isRookie": false,
               "availability": {
-                "status": "unconfirmed",
-                "statusRaw": null,
-                "detail": null,
-                "note": null,
+                "status": "active",
+                "statusRaw": "Active",
+                "detail": "active",
+                "note": "Worthy finished Thursday's 17-10 win over the Rams with three catches (on four targets) for 55 yards.",
                 "factor": 1
               },
               "inputs": {
@@ -954,10 +1009,10 @@
               "dataConfidence": "rookie",
               "isRookie": true,
               "availability": {
-                "status": "unconfirmed",
-                "statusRaw": null,
-                "detail": null,
-                "note": null,
+                "status": "active",
+                "statusRaw": "Active",
+                "detail": "active",
+                "note": "Ott played three snaps on special teams and didn't show up in the box score otherwise during the Chiefs' 17-10 win over the Rams on Thursday.",
                 "factor": 1
               },
               "inputs": {
@@ -1069,7 +1124,7 @@
                 "status": "active",
                 "statusRaw": "Active",
                 "detail": "active",
-                "note": "Allen caught his lone target for 19 yards during the Chiefs' 13-10 loss to the Bills on Thursday.",
+                "note": "Allen notched two catches for 15 yards on four targets in Thursday's 17-10 victory versus the Rams.",
                 "factor": 1
               },
               "inputs": {
@@ -1122,10 +1177,10 @@
               "dataConfidence": "full",
               "isRookie": false,
               "availability": {
-                "status": "active",
-                "statusRaw": "Active",
-                "detail": "active",
-                "note": "Rivers returned four kickoffs for 102 yards and did not log a snap on offense in Wednesday's 26-13 victory over the Packers.",
+                "status": "unconfirmed",
+                "statusRaw": null,
+                "detail": null,
+                "note": null,
                 "factor": 1
               },
               "inputs": {
@@ -1181,7 +1236,7 @@
                 "status": "active",
                 "statusRaw": "Active",
                 "detail": "active",
-                "note": "Smith gained 11 yards on two carries and caught his only target for four yards in a 26-13 win against Green Bay on Wednesday. He added 15 yards on his lone punt return.",
+                "note": "Smith failed to haul in his lone target and turned one carry into three yards during the Rams' 17-10 loss to the Chiefs on Thursday.",
                 "factor": 1
               },
               "inputs": {
@@ -1237,7 +1292,7 @@
                 "status": "active",
                 "statusRaw": "Active",
                 "detail": "active",
-                "note": "Atwell didn't log a touch or target Wednesday in a 26-13 victory over Green Bay.",
+                "note": "Atwell caught his lone target for 11 yards during the Rams' 17-10 loss to the Chiefs on Thursday.",
                 "factor": 1
               },
               "inputs": {
@@ -1405,7 +1460,7 @@
                 "status": "questionable",
                 "statusRaw": "Questionable",
                 "detail": "Shoulder",
-                "note": "Head coach Sean McVay said following Thursday's loss to the Chiefs that he thinks Stafford (shoulder) \"will get imaging done\" Friday, Adam Grosbard of The Orange County Register reports.",
+                "note": "Stafford did not undergo any tests or evaluations on his right shoulder after Thursday's loss to the Chiefs, Sarah Barshop of ESPN.com reports.",
                 "factor": 0.85
               },
               "inputs": {
@@ -1741,7 +1796,7 @@
                 "status": "active",
                 "statusRaw": "Active",
                 "detail": "active",
-                "note": "Klare played 52 snaps (43 on offense, nine on special teams) but didn't show up in the box score otherwise during the Rams' 26-13 win over the Packers on Wednesday.",
+                "note": "Klare caught one of two targets for a 16-yard touchdown Thursday in a Week 13 loss to the Chiefs.",
                 "factor": 1
               },
               "inputs": {
@@ -1753,6 +1808,62 @@
                 "roleFactor": 0.2,
                 "roleSource": "depth-2026",
                 "historyFactor": 1.08,
+                "oppRzDefIndex": 0.968,
+                "oppRzDefFactor": 0.981,
+                "oppRzTdRateAllowed": 0.1862,
+                "sampleYear": 2025,
+                "rosterYear": 2026
+              },
+              "oddsAvailable": false
+            }
+          }
+        },
+        {
+          "gsisId": "00-0039074",
+          "espnId": "4426553",
+          "name": "Davis Allen",
+          "team": "LA",
+          "position": "TE",
+          "depth": "TE",
+          "jersey": "87",
+          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/iweydtcrfchsl3mt6jtd",
+          "depthRank": 5,
+          "yearsExp": 3,
+          "isRookie": false,
+          "prevTeam": "LA",
+          "teamChanged": false,
+          "stats": {
+            "snapShare": 0.503,
+            "gamesPlayed": 17,
+            "rzTargets": 7,
+            "rzCarries": 0,
+            "tds": 3,
+            "statsSeason": 2025
+          },
+          "opponent": "KC",
+          "props": {
+            "atd": {
+              "probability": 0.0337,
+              "grade": "F",
+              "gradeLabel": "Avoid",
+              "dataConfidence": "full",
+              "isRookie": false,
+              "availability": {
+                "status": "unconfirmed",
+                "statusRaw": null,
+                "detail": null,
+                "note": null,
+                "factor": 1
+              },
+              "inputs": {
+                "tdRate": 0.176,
+                "rzPerGame": 0.41,
+                "snapShare": 0.503,
+                "gamesPlayed": 17,
+                "depthRank": 5,
+                "roleFactor": 0.2,
+                "roleSource": "depth-2026",
+                "historyFactor": 1,
                 "oppRzDefIndex": 0.968,
                 "oppRzDefFactor": 0.981,
                 "oppRzTdRateAllowed": 0.1862,
@@ -1962,10 +2073,10 @@
               "dataConfidence": "no-history",
               "isRookie": false,
               "availability": {
-                "status": "active",
-                "statusRaw": "Active",
-                "detail": "active",
-                "note": "The Rams signed Presley from the practice squad Saturday.",
+                "status": "unconfirmed",
+                "statusRaw": null,
+                "detail": null,
+                "note": null,
                 "factor": 1
               },
               "inputs": {
@@ -2357,7 +2468,7 @@
                 "status": "active",
                 "statusRaw": "Active",
                 "detail": "active",
-                "note": "Gray caught all three of his targets for 23 yards during the Chiefs' 13-10 loss to the Bills on Thursday.",
+                "note": "Gray caught two passes for 21 yards on three targets in the 17-10 win against the Rams on Thursday.",
                 "factor": 1
               },
               "inputs": {
@@ -2932,118 +3043,6 @@
                 "oppRzDefIndex": 0.775,
                 "oppRzDefFactor": 0.865,
                 "oppRzTdRateAllowed": 0.1491,
-                "sampleYear": 2025,
-                "rosterYear": 2026
-              },
-              "oddsAvailable": false
-            }
-          }
-        },
-        {
-          "gsisId": "00-0031381",
-          "espnId": "16800",
-          "name": "Davante Adams",
-          "team": "LA",
-          "position": "WR",
-          "depth": "WR",
-          "jersey": "17",
-          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/tdzluk4xau3arxqk9zsl",
-          "depthRank": 6,
-          "yearsExp": 12,
-          "isRookie": false,
-          "prevTeam": "LA",
-          "teamChanged": false,
-          "stats": {
-            "snapShare": 0.714,
-            "gamesPlayed": 14,
-            "rzTargets": 32,
-            "rzCarries": 0,
-            "tds": 14,
-            "statsSeason": 2025
-          },
-          "opponent": "KC",
-          "props": {
-            "atd": {
-              "probability": 0,
-              "grade": "F",
-              "gradeLabel": "Out",
-              "dataConfidence": "full",
-              "isRookie": false,
-              "availability": {
-                "status": "out",
-                "statusRaw": "Injured Reserve",
-                "detail": "Hamstring",
-                "note": "The Rams are not expected to open the 21-day practice window for Adams (hamstring) ahead of the team's Week 13 game against the Chiefs, Nate Adkins of The Athletic reports.",
-                "factor": 0
-              },
-              "inputs": {
-                "tdRate": 1,
-                "rzPerGame": 2.29,
-                "snapShare": 0.714,
-                "gamesPlayed": 14,
-                "depthRank": 6,
-                "roleFactor": 0.22,
-                "roleSource": "depth-2026",
-                "historyFactor": 1,
-                "oppRzDefIndex": 0.968,
-                "oppRzDefFactor": 0.981,
-                "oppRzTdRateAllowed": 0.1862,
-                "sampleYear": 2025,
-                "rosterYear": 2026
-              },
-              "oddsAvailable": false
-            }
-          }
-        },
-        {
-          "gsisId": "00-0039074",
-          "espnId": "4426553",
-          "name": "Davis Allen",
-          "team": "LA",
-          "position": "TE",
-          "depth": "TE",
-          "jersey": "87",
-          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/iweydtcrfchsl3mt6jtd",
-          "depthRank": 5,
-          "yearsExp": 3,
-          "isRookie": false,
-          "prevTeam": "LA",
-          "teamChanged": false,
-          "stats": {
-            "snapShare": 0.503,
-            "gamesPlayed": 17,
-            "rzTargets": 7,
-            "rzCarries": 0,
-            "tds": 3,
-            "statsSeason": 2025
-          },
-          "opponent": "KC",
-          "props": {
-            "atd": {
-              "probability": 0,
-              "grade": "F",
-              "gradeLabel": "Out",
-              "dataConfidence": "full",
-              "isRookie": false,
-              "availability": {
-                "status": "out",
-                "statusRaw": "Injured Reserve",
-                "detail": "Ankle",
-                "note": "The Rams placed Allen (ankle) on injured reserve Saturday.",
-                "factor": 0
-              },
-              "inputs": {
-                "tdRate": 0.176,
-                "rzPerGame": 0.41,
-                "snapShare": 0.503,
-                "gamesPlayed": 17,
-                "depthRank": 5,
-                "roleFactor": 0.2,
-                "roleSource": "depth-2026",
-                "historyFactor": 1,
-                "oppRzDefIndex": 0.968,
-                "oppRzDefFactor": 0.981,
-                "oppRzTdRateAllowed": 0.1862,
                 "sampleYear": 2025,
                 "rosterYear": 2026
               },
@@ -4115,7 +4114,7 @@
                 "status": "questionable",
                 "statusRaw": "Questionable",
                 "detail": "Hamstring",
-                "note": "Branch (hamstring) was a limited participant in practice Thursday, Tori McElhaney of the Falcons' official site reports.",
+                "note": "Branch (hamstring) is listed as questionable for Sunday's game against the Lions.",
                 "factor": 0.85
               },
               "inputs": {
@@ -4257,7 +4256,7 @@
           "position": "RB",
           "depth": "RB",
           "jersey": "15",
-          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/n1xhex1ytisxcbcggqu7",
+          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/bqcwmrneeghint7oh6x4",
           "depthRank": 3,
           "yearsExp": 4,
           "isRookie": false,
@@ -5489,7 +5488,7 @@
           "position": "TE",
           "depth": "TE",
           "jersey": "83",
-          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/knjuzxnzsfjxwcjxp5en",
+          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/w3weqkxsrjw9y4lb16gv",
           "depthRank": 3,
           "yearsExp": 8,
           "isRookie": false,
@@ -5627,7 +5626,7 @@
                 "status": "active",
                 "statusRaw": "Active",
                 "detail": "active",
-                "note": null,
+                "note": "Strand would be the Falcons' backup quarterback behind Andy Dalton if starter Michael Penix (back) is unable to play against the Lions on Sunday, Marc Raimondi of ESPN.com reports.",
                 "factor": 1
               },
               "inputs": {
@@ -5851,7 +5850,7 @@
                 "status": "out",
                 "statusRaw": "Out",
                 "detail": "Hamstring",
-                "note": "Dotson (hamstring) was a non-participant in Thursday's practice, Tori McElhaney of the Falcons' official site reports.",
+                "note": "Dotson (hamstring) has been ruled out for Sunday's game against the Lions.",
                 "factor": 0
               },
               "inputs": {
@@ -5907,7 +5906,7 @@
                 "status": "out",
                 "statusRaw": "Injured Reserve",
                 "detail": "Back",
-                "note": "Pacheco (back) was a full participant in Wednesday's practice.",
+                "note": "Pacheco (back) is listed as questionable for Sunday's game in Atlanta.",
                 "factor": 0
               },
               "inputs": {
@@ -6120,62 +6119,6 @@
           }
         },
         {
-          "gsisId": "00-0040719",
-          "espnId": "4882093",
-          "name": "Bhayshul Tuten",
-          "team": "JAX",
-          "position": "RB",
-          "depth": "RB",
-          "jersey": "33",
-          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ryjnphuyjbedmgpx5qqj",
-          "depthRank": 1,
-          "yearsExp": 1,
-          "isRookie": false,
-          "prevTeam": "JAX",
-          "teamChanged": false,
-          "stats": {
-            "snapShare": 0.211,
-            "gamesPlayed": 15,
-            "rzTargets": 2,
-            "rzCarries": 26,
-            "tds": 7,
-            "statsSeason": 2025
-          },
-          "opponent": "CHI",
-          "props": {
-            "atd": {
-              "probability": 0.3656,
-              "grade": "B",
-              "gradeLabel": "Strong",
-              "dataConfidence": "full",
-              "isRookie": false,
-              "availability": {
-                "status": "questionable",
-                "statusRaw": "Questionable",
-                "detail": "Ankle",
-                "note": "Tuten (ankle) wasn't spotted at Friday's practice, Ryan O'Halloran of The Florida Times-Union reports.",
-                "factor": 0.85
-              },
-              "inputs": {
-                "tdRate": 0.467,
-                "rzPerGame": 1.87,
-                "snapShare": 0.211,
-                "gamesPlayed": 15,
-                "depthRank": 1,
-                "roleFactor": 1,
-                "roleSource": "depth-2026",
-                "historyFactor": 1,
-                "oppRzDefIndex": 1.02,
-                "oppRzDefFactor": 1.012,
-                "oppRzTdRateAllowed": 0.1963,
-                "sampleYear": 2025,
-                "rosterYear": 2026
-              },
-              "oddsAvailable": false
-            }
-          }
-        },
-        {
           "gsisId": "00-0039919",
           "espnId": "4431299",
           "name": "Rome Odunze",
@@ -6232,62 +6175,6 @@
           }
         },
         {
-          "gsisId": "00-0038606",
-          "espnId": "4432620",
-          "name": "Parker Washington",
-          "team": "JAX",
-          "position": "WR",
-          "depth": "WR",
-          "jersey": "11",
-          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/yn0hc5xrz5nqeccg8two",
-          "depthRank": 1,
-          "yearsExp": 3,
-          "isRookie": false,
-          "prevTeam": "JAX",
-          "teamChanged": false,
-          "stats": {
-            "snapShare": 0.614,
-            "gamesPlayed": 16,
-            "rzTargets": 16,
-            "rzCarries": 1,
-            "tds": 7,
-            "statsSeason": 2025
-          },
-          "opponent": "CHI",
-          "props": {
-            "atd": {
-              "probability": 0.318,
-              "grade": "B",
-              "gradeLabel": "Strong",
-              "dataConfidence": "full",
-              "isRookie": false,
-              "availability": {
-                "status": "questionable",
-                "statusRaw": "Questionable",
-                "detail": "Shoulder",
-                "note": "Washington (shoulder) wasn't spotted at practice Friday, Ryan O'Halloran of the Florida Times-Union reports.",
-                "factor": 0.85
-              },
-              "inputs": {
-                "tdRate": 0.438,
-                "rzPerGame": 1.06,
-                "snapShare": 0.614,
-                "gamesPlayed": 16,
-                "depthRank": 1,
-                "roleFactor": 1,
-                "roleSource": "depth-2026",
-                "historyFactor": 1,
-                "oppRzDefIndex": 1.02,
-                "oppRzDefFactor": 1.012,
-                "oppRzTdRateAllowed": 0.1963,
-                "sampleYear": 2025,
-                "rosterYear": 2026
-              },
-              "oddsAvailable": false
-            }
-          }
-        },
-        {
           "gsisId": "00-0038611",
           "espnId": "4362619",
           "name": "Chris Rodriguez Jr.",
@@ -6321,7 +6208,7 @@
                 "status": "active",
                 "statusRaw": "Active",
                 "detail": "active",
-                "note": "Rodriguez rushed 12 times for 38 yards and three touchdowns and failed to bring in his only target in the Jaguars' 37-20 win over the Titans on Sunday.",
+                "note": "Rodriguez is in line for another start with Bhayshul Tuten (ankle/foot) ruled out for Sunday's game at Chicago.",
                 "factor": 1
               },
               "inputs": {
@@ -6377,7 +6264,7 @@
                 "status": "active",
                 "statusRaw": "Active",
                 "detail": "active",
-                "note": "Williams (finger) was a full participant in Wednesday's practice.",
+                "note": "Head coach Ben Johnson said Friday that Williams' middle finger injury \"hasn't been an issue\" during practice ahead of Sunday's game against the Jaguars, Dan Wiederer of the Chicago Tribune reports.",
                 "factor": 1
               },
               "inputs": {
@@ -6456,49 +6343,49 @@
           }
         },
         {
-          "gsisId": "00-0038935",
-          "espnId": "4430539",
-          "name": "Brenton Strange",
+          "gsisId": "00-0034960",
+          "espnId": "3916433",
+          "name": "Jakobi Meyers",
           "team": "JAX",
-          "position": "TE",
-          "depth": "TE",
-          "jersey": "85",
-          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/devxzxwf1sfficgncggm",
-          "depthRank": 1,
-          "yearsExp": 3,
+          "position": "WR",
+          "depth": "WR",
+          "jersey": "3",
+          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/zrs4ij8mvw7wr1uujwew",
+          "depthRank": 2,
+          "yearsExp": 7,
           "isRookie": false,
           "prevTeam": "JAX",
           "teamChanged": false,
           "stats": {
-            "snapShare": 0.748,
-            "gamesPlayed": 12,
-            "rzTargets": 10,
-            "rzCarries": 0,
+            "snapShare": 0.85,
+            "gamesPlayed": 16,
+            "rzTargets": 15,
+            "rzCarries": 2,
             "tds": 3,
             "statsSeason": 2025
           },
           "opponent": "CHI",
           "props": {
             "atd": {
-              "probability": 0.1859,
+              "probability": 0.1829,
               "grade": "C",
               "gradeLabel": "Lean",
               "dataConfidence": "full",
               "isRookie": false,
               "availability": {
-                "status": "questionable",
-                "statusRaw": "Questionable",
-                "detail": "Concussion",
-                "note": "Strange (concussion) wasn't seen at Thursday's practice,  Ryan O'Halloran of The Florida Times-Union reports.",
-                "factor": 0.85
+                "status": "active",
+                "statusRaw": "Active",
+                "detail": "active",
+                "note": "Meyers (ankle) doesn't carry an injury designation for Sunday's game against the Bears after practicing fully Friday.",
+                "factor": 1
               },
               "inputs": {
-                "tdRate": 0.25,
-                "rzPerGame": 0.83,
-                "snapShare": 0.748,
-                "gamesPlayed": 12,
-                "depthRank": 1,
-                "roleFactor": 1,
+                "tdRate": 0.188,
+                "rzPerGame": 1.06,
+                "snapShare": 0.85,
+                "gamesPlayed": 16,
+                "depthRank": 2,
+                "roleFactor": 0.9,
                 "roleSource": "depth-2026",
                 "historyFactor": 1,
                 "oppRzDefIndex": 1.02,
@@ -6598,10 +6485,10 @@
               "dataConfidence": "full",
               "isRookie": false,
               "availability": {
-                "status": "active",
-                "statusRaw": "Active",
-                "detail": "active",
-                "note": "Thomas brought in one of two targets for seven yards in the Jaguars' 37-20 win over the Titans on Sunday.",
+                "status": "unconfirmed",
+                "statusRaw": null,
+                "detail": null,
+                "note": null,
                 "factor": 1
               },
               "inputs": {
@@ -6611,62 +6498,6 @@
                 "gamesPlayed": 14,
                 "depthRank": 3,
                 "roleFactor": 0.72,
-                "roleSource": "depth-2026",
-                "historyFactor": 1,
-                "oppRzDefIndex": 1.02,
-                "oppRzDefFactor": 1.012,
-                "oppRzTdRateAllowed": 0.1963,
-                "sampleYear": 2025,
-                "rosterYear": 2026
-              },
-              "oddsAvailable": false
-            }
-          }
-        },
-        {
-          "gsisId": "00-0034960",
-          "espnId": "3916433",
-          "name": "Jakobi Meyers",
-          "team": "JAX",
-          "position": "WR",
-          "depth": "WR",
-          "jersey": "3",
-          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/zrs4ij8mvw7wr1uujwew",
-          "depthRank": 2,
-          "yearsExp": 7,
-          "isRookie": false,
-          "prevTeam": "JAX",
-          "teamChanged": false,
-          "stats": {
-            "snapShare": 0.85,
-            "gamesPlayed": 16,
-            "rzTargets": 15,
-            "rzCarries": 2,
-            "tds": 3,
-            "statsSeason": 2025
-          },
-          "opponent": "CHI",
-          "props": {
-            "atd": {
-              "probability": 0.1555,
-              "grade": "D",
-              "gradeLabel": "Fade",
-              "dataConfidence": "full",
-              "isRookie": false,
-              "availability": {
-                "status": "questionable",
-                "statusRaw": "Questionable",
-                "detail": "Ankle",
-                "note": "Meyers (ankle) remained limited at practice Thursday.",
-                "factor": 0.85
-              },
-              "inputs": {
-                "tdRate": 0.188,
-                "rzPerGame": 1.06,
-                "snapShare": 0.85,
-                "gamesPlayed": 16,
-                "depthRank": 2,
-                "roleFactor": 0.9,
                 "roleSource": "depth-2026",
                 "historyFactor": 1,
                 "oppRzDefIndex": 1.02,
@@ -6825,7 +6656,7 @@
                 "status": "active",
                 "statusRaw": "Active",
                 "detail": "active",
-                "note": "Cameron brought in five of six targets for 58 yards in the Jaguars' 37-20 win over the Titans on Sunday.",
+                "note": "Cameron will have a larger role on offense against the Bears on Sunday due to the absence of Parker Washington (shoulder), John Oehser and John Shipley of the Jaguars' official site report.",
                 "factor": 1
               },
               "inputs": {
@@ -7382,10 +7213,10 @@
               "dataConfidence": "full",
               "isRookie": false,
               "availability": {
-                "status": "active",
-                "statusRaw": "Active",
-                "detail": "active",
-                "note": "Hunter caught two passes for 29 yards on two targets in Sunday's 37-20 win over the Titans.",
+                "status": "unconfirmed",
+                "statusRaw": null,
+                "detail": null,
+                "note": null,
                 "factor": 1
               },
               "inputs": {
@@ -8057,7 +7888,7 @@
                 "status": "active",
                 "statusRaw": "Active",
                 "detail": "active",
-                "note": "Abdullah rushed eight times for 43 yards in Sunday's 37-20 win over the Titans. He added two catches for 22 yards on two targets.",
+                "note": "Regular starting running back Bhayshul Tuten (ankle) has been ruled out for Sunday's game at Chicago, John Oehser and John Shipley of the Jaguars' official site report,potentially opening up an expanded role for Abdullah.",
                 "factor": 1
               },
               "inputs": {
@@ -8160,17 +7991,17 @@
           "opponent": "CHI",
           "props": {
             "atd": {
-              "probability": 0.0197,
+              "probability": 0.0231,
               "grade": "F",
               "gradeLabel": "Avoid",
               "dataConfidence": "full",
               "isRookie": false,
               "availability": {
-                "status": "questionable",
-                "statusRaw": "Questionable",
-                "detail": "Ankle",
-                "note": "Morris (ankle) was a limited participant in Wednesday's practice.",
-                "factor": 0.85
+                "status": "active",
+                "statusRaw": "Active",
+                "detail": "active",
+                "note": "Morris (ankle) does not carry an official injury designation ahead of Sunday's game at Chicago.",
+                "factor": 1
               },
               "inputs": {
                 "tdRate": 0.083,
@@ -8528,62 +8359,6 @@
           }
         },
         {
-          "gsisId": "00-0033319",
-          "espnId": "3059989",
-          "name": "Nick Mullens",
-          "team": "JAX",
-          "position": "QB",
-          "depth": "QB",
-          "jersey": "14",
-          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/haxwyajgngz6quuyqg19",
-          "depthRank": 3,
-          "yearsExp": 9,
-          "isRookie": false,
-          "prevTeam": "JAX",
-          "teamChanged": false,
-          "stats": {
-            "snapShare": 0.112,
-            "gamesPlayed": 5,
-            "rzTargets": 0,
-            "rzCarries": 0,
-            "tds": 0,
-            "statsSeason": 2025
-          },
-          "opponent": "CHI",
-          "props": {
-            "atd": {
-              "probability": 0.0093,
-              "grade": "F",
-              "gradeLabel": "Avoid",
-              "dataConfidence": "full",
-              "isRookie": false,
-              "availability": {
-                "status": "active",
-                "statusRaw": "Active",
-                "detail": "active",
-                "note": "The Seahawks signed Mullens off the Jaguars' practice squad Wednesday, Tom Pelissero of Netflix reports.",
-                "factor": 1
-              },
-              "inputs": {
-                "tdRate": 0,
-                "rzPerGame": 0,
-                "snapShare": 0.112,
-                "gamesPlayed": 5,
-                "depthRank": 3,
-                "roleFactor": 0.1,
-                "roleSource": "depth-2026",
-                "historyFactor": 1,
-                "oppRzDefIndex": 1.02,
-                "oppRzDefFactor": 1.012,
-                "oppRzTdRateAllowed": 0.1963,
-                "sampleYear": 2025,
-                "rosterYear": 2026
-              },
-              "oddsAvailable": false
-            }
-          }
-        },
-        {
           "gsisId": "00-0039534",
           "espnId": "4362260",
           "name": "Carter Bradley",
@@ -8800,6 +8575,174 @@
                 "oppRzDefIndex": 0.991,
                 "oppRzDefFactor": 0.995,
                 "oppRzTdRateAllowed": 0.1908,
+                "sampleYear": 2025,
+                "rosterYear": 2026
+              },
+              "oddsAvailable": false
+            }
+          }
+        },
+        {
+          "gsisId": "00-0038606",
+          "espnId": "4432620",
+          "name": "Parker Washington",
+          "team": "JAX",
+          "position": "WR",
+          "depth": "WR",
+          "jersey": "11",
+          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/yn0hc5xrz5nqeccg8two",
+          "depthRank": 1,
+          "yearsExp": 3,
+          "isRookie": false,
+          "prevTeam": "JAX",
+          "teamChanged": false,
+          "stats": {
+            "snapShare": 0.614,
+            "gamesPlayed": 16,
+            "rzTargets": 16,
+            "rzCarries": 1,
+            "tds": 7,
+            "statsSeason": 2025
+          },
+          "opponent": "CHI",
+          "props": {
+            "atd": {
+              "probability": 0,
+              "grade": "F",
+              "gradeLabel": "Out",
+              "dataConfidence": "full",
+              "isRookie": false,
+              "availability": {
+                "status": "out",
+                "statusRaw": "Out",
+                "detail": "Shoulder",
+                "note": "Washington (shoulder) wasn't spotted at practice Friday, Ryan O'Halloran of the Florida Times-Union reports.",
+                "factor": 0
+              },
+              "inputs": {
+                "tdRate": 0.438,
+                "rzPerGame": 1.06,
+                "snapShare": 0.614,
+                "gamesPlayed": 16,
+                "depthRank": 1,
+                "roleFactor": 1,
+                "roleSource": "depth-2026",
+                "historyFactor": 1,
+                "oppRzDefIndex": 1.02,
+                "oppRzDefFactor": 1.012,
+                "oppRzTdRateAllowed": 0.1963,
+                "sampleYear": 2025,
+                "rosterYear": 2026
+              },
+              "oddsAvailable": false
+            }
+          }
+        },
+        {
+          "gsisId": "00-0038935",
+          "espnId": "4430539",
+          "name": "Brenton Strange",
+          "team": "JAX",
+          "position": "TE",
+          "depth": "TE",
+          "jersey": "85",
+          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/devxzxwf1sfficgncggm",
+          "depthRank": 1,
+          "yearsExp": 3,
+          "isRookie": false,
+          "prevTeam": "JAX",
+          "teamChanged": false,
+          "stats": {
+            "snapShare": 0.748,
+            "gamesPlayed": 12,
+            "rzTargets": 10,
+            "rzCarries": 0,
+            "tds": 3,
+            "statsSeason": 2025
+          },
+          "opponent": "CHI",
+          "props": {
+            "atd": {
+              "probability": 0,
+              "grade": "F",
+              "gradeLabel": "Out",
+              "dataConfidence": "full",
+              "isRookie": false,
+              "availability": {
+                "status": "out",
+                "statusRaw": "Out",
+                "detail": "Concussion",
+                "note": "Strange (concussion) has been ruled out for Sunday's game against the Bears, SI.com's John Shipley reports.",
+                "factor": 0
+              },
+              "inputs": {
+                "tdRate": 0.25,
+                "rzPerGame": 0.83,
+                "snapShare": 0.748,
+                "gamesPlayed": 12,
+                "depthRank": 1,
+                "roleFactor": 1,
+                "roleSource": "depth-2026",
+                "historyFactor": 1,
+                "oppRzDefIndex": 1.02,
+                "oppRzDefFactor": 1.012,
+                "oppRzTdRateAllowed": 0.1963,
+                "sampleYear": 2025,
+                "rosterYear": 2026
+              },
+              "oddsAvailable": false
+            }
+          }
+        },
+        {
+          "gsisId": "00-0040719",
+          "espnId": "4882093",
+          "name": "Bhayshul Tuten",
+          "team": "JAX",
+          "position": "RB",
+          "depth": "RB",
+          "jersey": "33",
+          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ryjnphuyjbedmgpx5qqj",
+          "depthRank": 1,
+          "yearsExp": 1,
+          "isRookie": false,
+          "prevTeam": "JAX",
+          "teamChanged": false,
+          "stats": {
+            "snapShare": 0.211,
+            "gamesPlayed": 15,
+            "rzTargets": 2,
+            "rzCarries": 26,
+            "tds": 7,
+            "statsSeason": 2025
+          },
+          "opponent": "CHI",
+          "props": {
+            "atd": {
+              "probability": 0,
+              "grade": "F",
+              "gradeLabel": "Out",
+              "dataConfidence": "full",
+              "isRookie": false,
+              "availability": {
+                "status": "out",
+                "statusRaw": "Out",
+                "detail": "Ankle",
+                "note": "Tuten (ankle) wasn't spotted at Friday's practice, Ryan O'Halloran of The Florida Times-Union reports.",
+                "factor": 0
+              },
+              "inputs": {
+                "tdRate": 0.467,
+                "rzPerGame": 1.87,
+                "snapShare": 0.211,
+                "gamesPlayed": 15,
+                "depthRank": 1,
+                "roleFactor": 1,
+                "roleSource": "depth-2026",
+                "historyFactor": 1,
+                "oppRzDefIndex": 1.02,
+                "oppRzDefFactor": 1.012,
+                "oppRzTdRateAllowed": 0.1963,
                 "sampleYear": 2025,
                 "rosterYear": 2026
               },
@@ -9143,7 +9086,7 @@
                 "status": "active",
                 "statusRaw": "Active",
                 "detail": "active",
-                "note": null,
+                "note": "Concepcion (hamstring) doesn't carry an injury designation for Sunday's game against the Bengals, Charlie Goldsmith of Charlie's Chalkboard reports.",
                 "factor": 1
               },
               "inputs": {
@@ -9199,7 +9142,7 @@
                 "status": "questionable",
                 "statusRaw": "Questionable",
                 "detail": "Quadriceps",
-                "note": "Boston (quadriceps) will be  listed as questionable for Sunday's game against the Bengals, Kelsey Russo of The Athletic reports.",
+                "note": "Boston (quadriceps) remained a non-participant at Friday's practice, Daniel Oyefusi of ESPN.com reports.",
                 "factor": 0.85
               },
               "inputs": {
@@ -9446,6 +9389,62 @@
           }
         },
         {
+          "gsisId": "00-0036407",
+          "espnId": "4241463",
+          "name": "Jerry Jeudy",
+          "team": "CLE",
+          "position": "WR",
+          "depth": "WR",
+          "jersey": "3",
+          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/szca1v9butuqkjs7ekpm",
+          "depthRank": 3,
+          "yearsExp": 6,
+          "isRookie": false,
+          "prevTeam": "CLE",
+          "teamChanged": false,
+          "stats": {
+            "snapShare": 0.845,
+            "gamesPlayed": 17,
+            "rzTargets": 9,
+            "rzCarries": 0,
+            "tds": 2,
+            "statsSeason": 2025
+          },
+          "opponent": "CIN",
+          "props": {
+            "atd": {
+              "probability": 0.1159,
+              "grade": "D",
+              "gradeLabel": "Fade",
+              "dataConfidence": "full",
+              "isRookie": false,
+              "availability": {
+                "status": "active",
+                "statusRaw": "Active",
+                "detail": "active",
+                "note": "Jeudy (hip) doesn't have an injury designation for Sunday's game against the Bengals, while teammate Denzel Boston (quad) is listed as questionable after missing practice all week, Mary Kay Cabot of The Cleveland Plain Dealer reports.",
+                "factor": 1
+              },
+              "inputs": {
+                "tdRate": 0.118,
+                "rzPerGame": 0.53,
+                "snapShare": 0.845,
+                "gamesPlayed": 17,
+                "depthRank": 3,
+                "roleFactor": 0.72,
+                "roleSource": "depth-2026",
+                "historyFactor": 1,
+                "oppRzDefIndex": 1.106,
+                "oppRzDefFactor": 1.064,
+                "oppRzTdRateAllowed": 0.2128,
+                "sampleYear": 2025,
+                "rosterYear": 2026
+              },
+              "oddsAvailable": false
+            }
+          }
+        },
+        {
           "gsisId": "00-0038619",
           "espnId": "4368003",
           "name": "Andrei Iosivas",
@@ -9494,62 +9493,6 @@
                 "oppRzDefIndex": 1.054,
                 "oppRzDefFactor": 1.032,
                 "oppRzTdRateAllowed": 0.2028,
-                "sampleYear": 2025,
-                "rosterYear": 2026
-              },
-              "oddsAvailable": false
-            }
-          }
-        },
-        {
-          "gsisId": "00-0036407",
-          "espnId": "4241463",
-          "name": "Jerry Jeudy",
-          "team": "CLE",
-          "position": "WR",
-          "depth": "WR",
-          "jersey": "3",
-          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/szca1v9butuqkjs7ekpm",
-          "depthRank": 3,
-          "yearsExp": 6,
-          "isRookie": false,
-          "prevTeam": "CLE",
-          "teamChanged": false,
-          "stats": {
-            "snapShare": 0.845,
-            "gamesPlayed": 17,
-            "rzTargets": 9,
-            "rzCarries": 0,
-            "tds": 2,
-            "statsSeason": 2025
-          },
-          "opponent": "CIN",
-          "props": {
-            "atd": {
-              "probability": 0.0985,
-              "grade": "D",
-              "gradeLabel": "Fade",
-              "dataConfidence": "full",
-              "isRookie": false,
-              "availability": {
-                "status": "questionable",
-                "statusRaw": "Questionable",
-                "detail": "Hip",
-                "note": "Jeudy (hip) was a limited participant at the Browns' practice Thursday.",
-                "factor": 0.85
-              },
-              "inputs": {
-                "tdRate": 0.118,
-                "rzPerGame": 0.53,
-                "snapShare": 0.845,
-                "gamesPlayed": 17,
-                "depthRank": 3,
-                "roleFactor": 0.72,
-                "roleSource": "depth-2026",
-                "historyFactor": 1,
-                "oppRzDefIndex": 1.106,
-                "oppRzDefFactor": 1.064,
-                "oppRzTdRateAllowed": 0.2128,
                 "sampleYear": 2025,
                 "rosterYear": 2026
               },
@@ -9670,6 +9613,62 @@
           }
         },
         {
+          "gsisId": "00-0040663",
+          "espnId": "5083076",
+          "name": "Harold Fannin Jr.",
+          "team": "CLE",
+          "position": "TE",
+          "depth": "TE",
+          "jersey": "44",
+          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/fxublmpnxx9uggsddwik",
+          "depthRank": 1,
+          "yearsExp": 1,
+          "isRookie": false,
+          "prevTeam": null,
+          "teamChanged": false,
+          "stats": {
+            "snapShare": 0,
+            "gamesPlayed": 0,
+            "rzTargets": 0,
+            "rzCarries": 0,
+            "tds": 0,
+            "statsSeason": null
+          },
+          "opponent": "CIN",
+          "props": {
+            "atd": {
+              "probability": 0.0936,
+              "grade": "D",
+              "gradeLabel": "Fade",
+              "dataConfidence": "no-history",
+              "isRookie": false,
+              "availability": {
+                "status": "active",
+                "statusRaw": "Active",
+                "detail": "active",
+                "note": "Fannin has cleared the league's concussion protocol and no longer has an injury designation for Sunday's game against the Bengals.",
+                "factor": 1
+              },
+              "inputs": {
+                "tdRate": 0,
+                "rzPerGame": 0,
+                "snapShare": 0,
+                "gamesPlayed": 0,
+                "depthRank": 1,
+                "roleFactor": 1,
+                "roleSource": "depth-2026",
+                "historyFactor": 0.55,
+                "oppRzDefIndex": 1.106,
+                "oppRzDefFactor": 1.064,
+                "oppRzTdRateAllowed": 0.2128,
+                "sampleYear": 2025,
+                "rosterYear": 2026
+              },
+              "oddsAvailable": false
+            }
+          }
+        },
+        {
           "gsisId": "00-0041069",
           "espnId": "5092508",
           "name": "Colbie Young",
@@ -9726,62 +9725,6 @@
           }
         },
         {
-          "gsisId": "00-0040663",
-          "espnId": "5083076",
-          "name": "Harold Fannin Jr.",
-          "team": "CLE",
-          "position": "TE",
-          "depth": "TE",
-          "jersey": "44",
-          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/fxublmpnxx9uggsddwik",
-          "depthRank": 1,
-          "yearsExp": 1,
-          "isRookie": false,
-          "prevTeam": null,
-          "teamChanged": false,
-          "stats": {
-            "snapShare": 0,
-            "gamesPlayed": 0,
-            "rzTargets": 0,
-            "rzCarries": 0,
-            "tds": 0,
-            "statsSeason": null
-          },
-          "opponent": "CIN",
-          "props": {
-            "atd": {
-              "probability": 0.0796,
-              "grade": "F",
-              "gradeLabel": "Avoid",
-              "dataConfidence": "no-history",
-              "isRookie": false,
-              "availability": {
-                "status": "questionable",
-                "statusRaw": "Questionable",
-                "detail": "Concussion",
-                "note": "Fannin (concussion) is listed as questionable for Sunday's contest against the Bengals, Kelsey Russo of The Athletic reports.",
-                "factor": 0.85
-              },
-              "inputs": {
-                "tdRate": 0,
-                "rzPerGame": 0,
-                "snapShare": 0,
-                "gamesPlayed": 0,
-                "depthRank": 1,
-                "roleFactor": 1,
-                "roleSource": "depth-2026",
-                "historyFactor": 0.55,
-                "oppRzDefIndex": 1.106,
-                "oppRzDefFactor": 1.064,
-                "oppRzTdRateAllowed": 0.2128,
-                "sampleYear": 2025,
-                "rosterYear": 2026
-              },
-              "oddsAvailable": false
-            }
-          }
-        },
-        {
           "gsisId": "00-0036442",
           "espnId": "3915511",
           "name": "Joe Burrow",
@@ -9815,7 +9758,7 @@
                 "status": "questionable",
                 "statusRaw": "Questionable",
                 "detail": "Ankle",
-                "note": "Burrow (ankle) is listed as questionable for Sunday's game against the Browns.",
+                "note": "Burrow (ankle) is expected to play Sunday against the Browns, Geoff Hobson of the Bengals' official site reports.",
                 "factor": 0.85
               },
               "inputs": {
@@ -10484,10 +10427,10 @@
               "dataConfidence": "rookie",
               "isRookie": true,
               "availability": {
-                "status": "unconfirmed",
-                "statusRaw": null,
-                "detail": null,
-                "note": null,
+                "status": "active",
+                "statusRaw": "Active",
+                "detail": "active",
+                "note": "The Browns signed Ryan off the practice squad to the active roster Saturday.",
                 "factor": 1
               },
               "inputs": {
@@ -11383,7 +11326,7 @@
                 "status": "out",
                 "statusRaw": "Injured Reserve",
                 "detail": "Knee - ACL",
-                "note": "The Browns placed Watson (knee) on injured reserve Tuesday.",
+                "note": "Watson is expected to be sidelined for the entire 2027 season while recovering from multiple knee surgeries, Tom Pelissero of Netflix reports.",
                 "factor": 0
               },
               "inputs": {
@@ -11439,7 +11382,7 @@
                 "status": "out",
                 "statusRaw": "Out",
                 "detail": "Quadriceps",
-                "note": "out",
+                "note": "Corley (quadriceps) has been ruled out for Sunday's game against the Bengals, Scott Petrak of the Elyria Chronicle-Telegram reports.",
                 "factor": 0
               },
               "inputs": {
@@ -11741,7 +11684,7 @@
                 "status": "questionable",
                 "statusRaw": "Questionable",
                 "detail": "Shoulder",
-                "note": "Tate (shoulder/neck) was listed as a limited participant on Thursday's injury report.",
+                "note": "Tate (shoulder/neck) is listed as questionable for Sunday's game against the Commanders after returning to a full practice Friday.",
                 "factor": 0.85
               },
               "inputs": {
@@ -11753,6 +11696,62 @@
                 "roleFactor": 1,
                 "roleSource": "depth-2026",
                 "historyFactor": 1.18,
+                "oppRzDefIndex": 1.131,
+                "oppRzDefFactor": 1.079,
+                "oppRzTdRateAllowed": 0.2176,
+                "sampleYear": 2025,
+                "rosterYear": 2026
+              },
+              "oddsAvailable": false
+            }
+          }
+        },
+        {
+          "gsisId": "00-0040170",
+          "espnId": "4883647",
+          "name": "Elic Ayomanor",
+          "team": "TEN",
+          "position": "WR",
+          "depth": "WR",
+          "jersey": "5",
+          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/xozpynzjbuorn6ixdjh3",
+          "depthRank": 2,
+          "yearsExp": 1,
+          "isRookie": false,
+          "prevTeam": "TEN",
+          "teamChanged": false,
+          "stats": {
+            "snapShare": 0.806,
+            "gamesPlayed": 16,
+            "rzTargets": 8,
+            "rzCarries": 0,
+            "tds": 4,
+            "statsSeason": 2025
+          },
+          "opponent": "WAS",
+          "props": {
+            "atd": {
+              "probability": 0.2344,
+              "grade": "C",
+              "gradeLabel": "Lean",
+              "dataConfidence": "full",
+              "isRookie": false,
+              "availability": {
+                "status": "active",
+                "statusRaw": "Active",
+                "detail": "active",
+                "note": "Ayomanor may take on a larger role after teammate Chimere Dike (shoulder) was placed on injured reserve Friday.",
+                "factor": 1
+              },
+              "inputs": {
+                "tdRate": 0.25,
+                "rzPerGame": 0.5,
+                "snapShare": 0.806,
+                "gamesPlayed": 16,
+                "depthRank": 2,
+                "roleFactor": 0.9,
+                "roleSource": "depth-2026",
+                "historyFactor": 1,
                 "oppRzDefIndex": 1.131,
                 "oppRzDefFactor": 1.079,
                 "oppRzTdRateAllowed": 0.2176,
@@ -11820,62 +11819,6 @@
           }
         },
         {
-          "gsisId": "00-0040170",
-          "espnId": "4883647",
-          "name": "Elic Ayomanor",
-          "team": "TEN",
-          "position": "WR",
-          "depth": "WR",
-          "jersey": "5",
-          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/xozpynzjbuorn6ixdjh3",
-          "depthRank": 3,
-          "yearsExp": 1,
-          "isRookie": false,
-          "prevTeam": "TEN",
-          "teamChanged": false,
-          "stats": {
-            "snapShare": 0.806,
-            "gamesPlayed": 16,
-            "rzTargets": 8,
-            "rzCarries": 0,
-            "tds": 4,
-            "statsSeason": 2025
-          },
-          "opponent": "WAS",
-          "props": {
-            "atd": {
-              "probability": 0.1875,
-              "grade": "C",
-              "gradeLabel": "Lean",
-              "dataConfidence": "full",
-              "isRookie": false,
-              "availability": {
-                "status": "active",
-                "statusRaw": "Active",
-                "detail": "active",
-                "note": "Ayomanor caught two of four targets for 28 yards and a touchdown in Sunday's 37-20 loss to the Jaguars.",
-                "factor": 1
-              },
-              "inputs": {
-                "tdRate": 0.25,
-                "rzPerGame": 0.5,
-                "snapShare": 0.806,
-                "gamesPlayed": 16,
-                "depthRank": 3,
-                "roleFactor": 0.72,
-                "roleSource": "depth-2026",
-                "historyFactor": 1,
-                "oppRzDefIndex": 1.131,
-                "oppRzDefFactor": 1.079,
-                "oppRzTdRateAllowed": 0.2176,
-                "sampleYear": 2025,
-                "rosterYear": 2026
-              },
-              "oddsAvailable": false
-            }
-          }
-        },
-        {
           "gsisId": "00-0033699",
           "espnId": "3068267",
           "name": "Austin Ekeler",
@@ -11900,17 +11843,17 @@
           "opponent": "TEN",
           "props": {
             "atd": {
-              "probability": 0.1611,
-              "grade": "D",
-              "gradeLabel": "Fade",
+              "probability": 0.1895,
+              "grade": "C",
+              "gradeLabel": "Lean",
               "dataConfidence": "full",
               "isRookie": false,
               "availability": {
-                "status": "questionable",
-                "statusRaw": "Questionable",
-                "detail": "Knee",
-                "note": "Ekeler (knee/ankle) was a non-participant in Thursday's practice.",
-                "factor": 0.85
+                "status": "active",
+                "statusRaw": "Active",
+                "detail": "active",
+                "note": "Ekeler (knee/ankle) doesn't have a designation for Sunday's game at Tennessee, Zach Selby of the Commanders' official site reports.",
+                "factor": 1
               },
               "inputs": {
                 "tdRate": 0,
@@ -11988,6 +11931,62 @@
           }
         },
         {
+          "gsisId": "00-0037742",
+          "espnId": "4567156",
+          "name": "Treylon Burks",
+          "team": "WAS",
+          "position": "WR",
+          "depth": "WR",
+          "jersey": "13",
+          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/bmozbzdxgnnwdniuvgnn",
+          "depthRank": 3,
+          "yearsExp": 4,
+          "isRookie": false,
+          "prevTeam": "WAS",
+          "teamChanged": false,
+          "stats": {
+            "snapShare": 0.601,
+            "gamesPlayed": 8,
+            "rzTargets": 4,
+            "rzCarries": 0,
+            "tds": 1,
+            "statsSeason": 2025
+          },
+          "opponent": "TEN",
+          "props": {
+            "atd": {
+              "probability": 0.1474,
+              "grade": "D",
+              "gradeLabel": "Fade",
+              "dataConfidence": "full",
+              "isRookie": false,
+              "availability": {
+                "status": "active",
+                "statusRaw": "Active",
+                "detail": "active",
+                "note": "Burks (hip) doesn't have an injury designation for Sunday's matchup with Tennessee.",
+                "factor": 1
+              },
+              "inputs": {
+                "tdRate": 0.125,
+                "rzPerGame": 0.5,
+                "snapShare": 0.601,
+                "gamesPlayed": 8,
+                "depthRank": 3,
+                "roleFactor": 0.72,
+                "roleSource": "depth-2026",
+                "historyFactor": 1,
+                "oppRzDefIndex": 1.307,
+                "oppRzDefFactor": 1.18,
+                "oppRzTdRateAllowed": 0.2516,
+                "sampleYear": 2025,
+                "rosterYear": 2026
+              },
+              "oddsAvailable": false
+            }
+          }
+        },
+        {
           "gsisId": "00-0040676",
           "espnId": "4688380",
           "name": "Cam Ward",
@@ -12036,62 +12035,6 @@
                 "oppRzDefIndex": 1.131,
                 "oppRzDefFactor": 1.079,
                 "oppRzTdRateAllowed": 0.2176,
-                "sampleYear": 2025,
-                "rosterYear": 2026
-              },
-              "oddsAvailable": false
-            }
-          }
-        },
-        {
-          "gsisId": "00-0037742",
-          "espnId": "4567156",
-          "name": "Treylon Burks",
-          "team": "WAS",
-          "position": "WR",
-          "depth": "WR",
-          "jersey": "13",
-          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/bmozbzdxgnnwdniuvgnn",
-          "depthRank": 3,
-          "yearsExp": 4,
-          "isRookie": false,
-          "prevTeam": "WAS",
-          "teamChanged": false,
-          "stats": {
-            "snapShare": 0.601,
-            "gamesPlayed": 8,
-            "rzTargets": 4,
-            "rzCarries": 0,
-            "tds": 1,
-            "statsSeason": 2025
-          },
-          "opponent": "TEN",
-          "props": {
-            "atd": {
-              "probability": 0.1253,
-              "grade": "D",
-              "gradeLabel": "Fade",
-              "dataConfidence": "full",
-              "isRookie": false,
-              "availability": {
-                "status": "questionable",
-                "statusRaw": "Questionable",
-                "detail": "Hip",
-                "note": "Burks (hip) was a limited participant in Thursday's practice.",
-                "factor": 0.85
-              },
-              "inputs": {
-                "tdRate": 0.125,
-                "rzPerGame": 0.5,
-                "snapShare": 0.601,
-                "gamesPlayed": 8,
-                "depthRank": 3,
-                "roleFactor": 0.72,
-                "roleSource": "depth-2026",
-                "historyFactor": 1,
-                "oppRzDefIndex": 1.307,
-                "oppRzDefFactor": 1.18,
-                "oppRzTdRateAllowed": 0.2516,
                 "sampleYear": 2025,
                 "rosterYear": 2026
               },
@@ -12380,6 +12323,118 @@
           }
         },
         {
+          "gsisId": "00-0034837",
+          "espnId": "3925357",
+          "name": "Calvin Ridley",
+          "team": "TEN",
+          "position": "WR",
+          "depth": "WR",
+          "jersey": "0",
+          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/zwlil5uar0xasdbf6frm",
+          "depthRank": 3,
+          "yearsExp": 8,
+          "isRookie": false,
+          "prevTeam": "TEN",
+          "teamChanged": false,
+          "stats": {
+            "snapShare": 0.571,
+            "gamesPlayed": 7,
+            "rzTargets": 2,
+            "rzCarries": 0,
+            "tds": 0,
+            "statsSeason": 2025
+          },
+          "opponent": "WAS",
+          "props": {
+            "atd": {
+              "probability": 0.0914,
+              "grade": "D",
+              "gradeLabel": "Fade",
+              "dataConfidence": "full",
+              "isRookie": false,
+              "availability": {
+                "status": "active",
+                "statusRaw": "Active",
+                "detail": "active",
+                "note": "Ridley may get more playing time with Chimere Dike (shoulder) ruled out for the rest of the season, Terry McCormick of TitanInsider.com reports.",
+                "factor": 1
+              },
+              "inputs": {
+                "tdRate": 0,
+                "rzPerGame": 0.29,
+                "snapShare": 0.571,
+                "gamesPlayed": 7,
+                "depthRank": 3,
+                "roleFactor": 0.72,
+                "roleSource": "depth-2026",
+                "historyFactor": 1,
+                "oppRzDefIndex": 1.131,
+                "oppRzDefFactor": 1.079,
+                "oppRzTdRateAllowed": 0.2176,
+                "sampleYear": 2025,
+                "rosterYear": 2026
+              },
+              "oddsAvailable": false
+            }
+          }
+        },
+        {
+          "gsisId": "00-0040522",
+          "espnId": "4431353",
+          "name": "Xavier Restrepo",
+          "team": "TEN",
+          "position": "WR",
+          "depth": "WR",
+          "jersey": "87",
+          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/f8aoygwmzxztmfrmo8tc",
+          "depthRank": 4,
+          "yearsExp": 1,
+          "isRookie": false,
+          "prevTeam": "TEN",
+          "teamChanged": false,
+          "stats": {
+            "snapShare": 0.22,
+            "gamesPlayed": 2,
+            "rzTargets": 1,
+            "rzCarries": 0,
+            "tds": 0,
+            "statsSeason": 2025
+          },
+          "opponent": "WAS",
+          "props": {
+            "atd": {
+              "probability": 0.0802,
+              "grade": "D",
+              "gradeLabel": "Fade",
+              "dataConfidence": "full",
+              "isRookie": false,
+              "availability": {
+                "status": "active",
+                "statusRaw": "Active",
+                "detail": "active",
+                "note": "Restrepo will likely be the Titans' punt returner for the rest of the regular season in the absence of Chimere Dike (shoulder), who was placed on injured reserve Friday, Turron Davenport of ESPN.com reports.",
+                "factor": 1
+              },
+              "inputs": {
+                "tdRate": 0,
+                "rzPerGame": 0.5,
+                "snapShare": 0.22,
+                "gamesPlayed": 2,
+                "depthRank": 4,
+                "roleFactor": 0.42,
+                "roleSource": "depth-2026",
+                "historyFactor": 1,
+                "oppRzDefIndex": 1.131,
+                "oppRzDefFactor": 1.079,
+                "oppRzTdRateAllowed": 0.2176,
+                "sampleYear": 2025,
+                "rosterYear": 2026
+              },
+              "oddsAvailable": false
+            }
+          }
+        },
+        {
           "gsisId": "00-0035659",
           "espnId": "3121422",
           "name": "Terry McLaurin",
@@ -12596,62 +12651,6 @@
                 "oppRzDefIndex": 1.307,
                 "oppRzDefFactor": 1.18,
                 "oppRzTdRateAllowed": 0.2516,
-                "sampleYear": 2025,
-                "rosterYear": 2026
-              },
-              "oddsAvailable": false
-            }
-          }
-        },
-        {
-          "gsisId": "00-0034837",
-          "espnId": "3925357",
-          "name": "Calvin Ridley",
-          "team": "TEN",
-          "position": "WR",
-          "depth": "WR",
-          "jersey": "0",
-          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/zwlil5uar0xasdbf6frm",
-          "depthRank": 4,
-          "yearsExp": 8,
-          "isRookie": false,
-          "prevTeam": "TEN",
-          "teamChanged": false,
-          "stats": {
-            "snapShare": 0.571,
-            "gamesPlayed": 7,
-            "rzTargets": 2,
-            "rzCarries": 0,
-            "tds": 0,
-            "statsSeason": 2025
-          },
-          "opponent": "WAS",
-          "props": {
-            "atd": {
-              "probability": 0.0533,
-              "grade": "F",
-              "gradeLabel": "Avoid",
-              "dataConfidence": "full",
-              "isRookie": false,
-              "availability": {
-                "status": "active",
-                "statusRaw": "Active",
-                "detail": "active",
-                "note": "Ridley caught his only target for nine yards during Sunday's 37-20 loss to the Jaguars.",
-                "factor": 1
-              },
-              "inputs": {
-                "tdRate": 0,
-                "rzPerGame": 0.29,
-                "snapShare": 0.571,
-                "gamesPlayed": 7,
-                "depthRank": 4,
-                "roleFactor": 0.42,
-                "roleSource": "depth-2026",
-                "historyFactor": 1,
-                "oppRzDefIndex": 1.131,
-                "oppRzDefFactor": 1.079,
-                "oppRzTdRateAllowed": 0.2176,
                 "sampleYear": 2025,
                 "rosterYear": 2026
               },
@@ -13100,62 +13099,6 @@
                 "oppRzDefIndex": 1.307,
                 "oppRzDefFactor": 1.18,
                 "oppRzTdRateAllowed": 0.2516,
-                "sampleYear": 2025,
-                "rosterYear": 2026
-              },
-              "oddsAvailable": false
-            }
-          }
-        },
-        {
-          "gsisId": "00-0040522",
-          "espnId": "4431353",
-          "name": "Xavier Restrepo",
-          "team": "TEN",
-          "position": "WR",
-          "depth": "WR",
-          "jersey": "87",
-          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/f8aoygwmzxztmfrmo8tc",
-          "depthRank": 5,
-          "yearsExp": 1,
-          "isRookie": false,
-          "prevTeam": "TEN",
-          "teamChanged": false,
-          "stats": {
-            "snapShare": 0.22,
-            "gamesPlayed": 2,
-            "rzTargets": 1,
-            "rzCarries": 0,
-            "tds": 0,
-            "statsSeason": 2025
-          },
-          "opponent": "WAS",
-          "props": {
-            "atd": {
-              "probability": 0.042,
-              "grade": "F",
-              "gradeLabel": "Avoid",
-              "dataConfidence": "full",
-              "isRookie": false,
-              "availability": {
-                "status": "active",
-                "statusRaw": "Active",
-                "detail": "active",
-                "note": "Restrepo caught one pass for seven yards on two targets in Sunday's 37-20 loss to the Jaguars.",
-                "factor": 1
-              },
-              "inputs": {
-                "tdRate": 0,
-                "rzPerGame": 0.5,
-                "snapShare": 0.22,
-                "gamesPlayed": 2,
-                "depthRank": 5,
-                "roleFactor": 0.22,
-                "roleSource": "depth-2026",
-                "historyFactor": 1,
-                "oppRzDefIndex": 1.131,
-                "oppRzDefFactor": 1.079,
-                "oppRzTdRateAllowed": 0.2176,
                 "sampleYear": 2025,
                 "rosterYear": 2026
               },
@@ -14236,7 +14179,7 @@
           "depth": "WR",
           "jersey": "17",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/jcxkarajirurpxlxl1rj",
-          "depthRank": 2,
+          "depthRank": 5,
           "yearsExp": 1,
           "isRookie": false,
           "prevTeam": "TEN",
@@ -14269,8 +14212,8 @@
                 "rzPerGame": 0.94,
                 "snapShare": 0.593,
                 "gamesPlayed": 17,
-                "depthRank": 2,
-                "roleFactor": 0.9,
+                "depthRank": 5,
+                "roleFactor": 0.22,
                 "roleSource": "depth-2026",
                 "historyFactor": 1,
                 "oppRzDefIndex": 1.131,
@@ -14317,7 +14260,7 @@
                 "status": "out",
                 "statusRaw": "Injured Reserve",
                 "detail": "Calf",
-                "note": "Brown (calf) was a full participant in Wednesday's practice.",
+                "note": "Brown (calf) is questionable for Sunday's game against the Titans but is expected to be activated from injured reserve by the Commanders on Saturday, Cameron Wolfe of NFL Network reports.",
                 "factor": 0
               },
               "inputs": {
@@ -14373,7 +14316,7 @@
                 "status": "out",
                 "statusRaw": "Out",
                 "detail": "Neck",
-                "note": "McCaffrey (neck) did not participate in practice Thursday.",
+                "note": "McCaffrey (neck) has been ruled out ahead of Sunday's game against the Titans, Zach Selby of the Commanders' official site reports.",
                 "factor": 0
               },
               "inputs": {
@@ -14563,7 +14506,7 @@
                 "status": "questionable",
                 "statusRaw": "Questionable",
                 "detail": "Finger",
-                "note": "Jacobs (finger) was a limited participant in Thursday's practice.",
+                "note": "Jacobs (finger) is listed as questionable for Sunday's game in New Orleans.",
                 "factor": 0.85
               },
               "inputs": {
@@ -14731,7 +14674,7 @@
                 "status": "questionable",
                 "statusRaw": "Questionable",
                 "detail": "Concussion",
-                "note": "Watson (concussion/rib) is practicing Friday and appears on track to clear concussion protocol before Sunday's game at New Orleans, Rob Demovsky of ESPN.com reports.",
+                "note": "Watson (concussion/rib) is expected to play against the Saints on Sunday, Tom Pelissero of Netflix reports.",
                 "factor": 0.85
               },
               "inputs": {
@@ -14843,7 +14786,7 @@
                 "status": "active",
                 "statusRaw": "Active",
                 "detail": "active",
-                "note": null,
+                "note": "Johnson (hamstring/wrist) doesn't have a designation for Sunday's game against the Packers.",
                 "factor": 1
               },
               "inputs": {
@@ -15235,7 +15178,7 @@
                 "status": "active",
                 "statusRaw": "Active",
                 "detail": "active",
-                "note": "Fant (calf) was a limited participant in Thursday's practice, Katherine Terrell of ESPN.com reports.",
+                "note": "Fant (calf) and Juwan Johnson (hamstring) have been cleared to play Sunday against the Packers.",
                 "factor": 1
               },
               "inputs": {
@@ -15403,7 +15346,7 @@
                 "status": "questionable",
                 "statusRaw": "Questionable",
                 "detail": "Ankle",
-                "note": "Golden (ankle) was listed as a limited participant on Thursday's injury report, Matt Schneidman of The Athletic reports.",
+                "note": "Golden (ankle) is listed as questionable for Sunday's contest in New Orleans, Wes Hodkiewicz of the Packers' official site reports.",
                 "factor": 0.85
               },
               "inputs": {
@@ -16298,8 +16241,8 @@
               "availability": {
                 "status": "questionable",
                 "statusRaw": "Questionable",
-                "detail": "questionable",
-                "note": "Smith (lower back) did not participate at the Packers' practice Thursday.",
+                "detail": "Hip",
+                "note": "Smith (glute) is questionable for Sunday's game against the Saints.",
                 "factor": 0.85
               },
               "inputs": {
@@ -17688,62 +17631,6 @@
           }
         },
         {
-          "gsisId": "00-0040715",
-          "espnId": "4696981",
-          "name": "Cam Skattebo",
-          "team": "NYG",
-          "position": "RB",
-          "depth": "RB",
-          "jersey": "44",
-          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/hlggiqdfvj1f4kntkafr",
-          "depthRank": 1,
-          "yearsExp": 1,
-          "isRookie": false,
-          "prevTeam": "NYG",
-          "teamChanged": false,
-          "stats": {
-            "snapShare": 0.523,
-            "gamesPlayed": 8,
-            "rzTargets": 4,
-            "rzCarries": 24,
-            "tds": 7,
-            "statsSeason": 2025
-          },
-          "opponent": "SF",
-          "props": {
-            "atd": {
-              "probability": 0.5464,
-              "grade": "A",
-              "gradeLabel": "Elite",
-              "dataConfidence": "full",
-              "isRookie": false,
-              "availability": {
-                "status": "questionable",
-                "statusRaw": "Questionable",
-                "detail": "Calf",
-                "note": "Skattebo (calf) isn't practicing Friday for the third straight day, Jordan Raanan of ESPN reports.",
-                "factor": 0.85
-              },
-              "inputs": {
-                "tdRate": 0.875,
-                "rzPerGame": 3.5,
-                "snapShare": 0.523,
-                "gamesPlayed": 8,
-                "depthRank": 1,
-                "roleFactor": 1,
-                "roleSource": "depth-2026",
-                "historyFactor": 1,
-                "oppRzDefIndex": 1.054,
-                "oppRzDefFactor": 1.032,
-                "oppRzTdRateAllowed": 0.2028,
-                "sampleYear": 2025,
-                "rosterYear": 2026
-              },
-              "oddsAvailable": false
-            }
-          }
-        },
-        {
           "gsisId": "00-0033288",
           "espnId": "3040151",
           "name": "George Kittle",
@@ -17889,7 +17776,7 @@
                 "status": "questionable",
                 "statusRaw": "Questionable",
                 "detail": "Achilles",
-                "note": "Evans (Achilles) practiced Friday, Cam Inman of The San Jose Mercury News reports.",
+                "note": "Evans (Achilles) is listed as questionable for Sunday's game against the Giants, Matt Maiocco of NBC Sports Bay Area reports.",
                 "factor": 0.85
               },
               "inputs": {
@@ -17968,62 +17855,6 @@
           }
         },
         {
-          "gsisId": "00-0035719",
-          "espnId": "3126486",
-          "name": "Deebo Samuel Sr.",
-          "team": "SF",
-          "position": "WR",
-          "depth": "WR",
-          "jersey": "19",
-          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ntgyhqg6hq7fanhhsqiw",
-          "depthRank": 2,
-          "yearsExp": 7,
-          "isRookie": false,
-          "prevTeam": "WAS",
-          "teamChanged": true,
-          "stats": {
-            "snapShare": 0.722,
-            "gamesPlayed": 16,
-            "rzTargets": 13,
-            "rzCarries": 4,
-            "tds": 6,
-            "statsSeason": 2025
-          },
-          "opponent": "NYG",
-          "props": {
-            "atd": {
-              "probability": 0.2782,
-              "grade": "C",
-              "gradeLabel": "Lean",
-              "dataConfidence": "full",
-              "isRookie": false,
-              "availability": {
-                "status": "questionable",
-                "statusRaw": "Questionable",
-                "detail": "Shoulder",
-                "note": "Samuel (shoulder) wasn't spotted during the open portion of Friday's practice, Matt Barrows of The Athletic reports.",
-                "factor": 0.85
-              },
-              "inputs": {
-                "tdRate": 0.375,
-                "rzPerGame": 1.06,
-                "snapShare": 0.722,
-                "gamesPlayed": 16,
-                "depthRank": 2,
-                "roleFactor": 0.9,
-                "roleSource": "depth-2026",
-                "historyFactor": 1,
-                "oppRzDefIndex": 1.184,
-                "oppRzDefFactor": 1.11,
-                "oppRzTdRateAllowed": 0.2278,
-                "sampleYear": 2025,
-                "rosterYear": 2026
-              },
-              "oddsAvailable": false
-            }
-          }
-        },
-        {
           "gsisId": "00-0037834",
           "espnId": "4361741",
           "name": "Brock Purdy",
@@ -18056,8 +17887,8 @@
               "availability": {
                 "status": "questionable",
                 "statusRaw": "Questionable",
-                "detail": "Ankle",
-                "note": "Purdy (ankle) participated in Friday's practice, Cam Inman of The San Jose Mercury News reports.",
+                "detail": "Personal",
+                "note": "Head coach Kyle Shanahan said Friday that Purdy (ankle) will start Sunday's game at the Giants, Matt Barrows of The Athletic reports.",
                 "factor": 0.85
               },
               "inputs": {
@@ -18278,10 +18109,10 @@
               "dataConfidence": "full",
               "isRookie": false,
               "availability": {
-                "status": "unconfirmed",
-                "statusRaw": null,
-                "detail": null,
-                "note": null,
+                "status": "active",
+                "statusRaw": "Active",
+                "detail": "active",
+                "note": "Singletary figures to handle a large workload Sunday against the 49ers after the Giants ruled out Cam Skattebo (calf) and listed Tyrone Tracy (hamstring) as doubtful, Jordan Raanan of ESPN.com reports.",
                 "factor": 1
               },
               "inputs": {
@@ -18311,7 +18142,7 @@
           "position": "WR",
           "depth": "WR",
           "jersey": "3",
-          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ngk2iwpbmdeivvrpwk9h",
+          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/cldoddx3sjdogmntzwb0",
           "depthRank": 3,
           "yearsExp": 13,
           "isRookie": false,
@@ -18864,6 +18695,62 @@
           }
         },
         {
+          "gsisId": "00-0040172",
+          "espnId": "4431466",
+          "name": "Jordan Watkins",
+          "team": "SF",
+          "position": "WR",
+          "depth": "WR",
+          "jersey": "17",
+          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/agcwewjrj4dfssqkzksp",
+          "depthRank": 4,
+          "yearsExp": 1,
+          "isRookie": false,
+          "prevTeam": null,
+          "teamChanged": false,
+          "stats": {
+            "snapShare": 0,
+            "gamesPlayed": 0,
+            "rzTargets": 0,
+            "rzCarries": 0,
+            "tds": 0,
+            "statsSeason": null
+          },
+          "opponent": "NYG",
+          "props": {
+            "atd": {
+              "probability": 0.0564,
+              "grade": "F",
+              "gradeLabel": "Avoid",
+              "dataConfidence": "no-history",
+              "isRookie": false,
+              "availability": {
+                "status": "active",
+                "statusRaw": "Active",
+                "detail": "active",
+                "note": "Watkins (groin) doesn't have an injury designation for Sunday's game at the Giants, while fellow wideout Deebo Samuel (shoulder) has been ruled out, Matt Barrows of The Athletic reports.",
+                "factor": 1
+              },
+              "inputs": {
+                "tdRate": 0,
+                "rzPerGame": 0,
+                "snapShare": 0,
+                "gamesPlayed": 0,
+                "depthRank": 4,
+                "roleFactor": 0.42,
+                "roleSource": "depth-2026",
+                "historyFactor": 0.55,
+                "oppRzDefIndex": 1.184,
+                "oppRzDefFactor": 1.11,
+                "oppRzTdRateAllowed": 0.2278,
+                "sampleYear": 2025,
+                "rosterYear": 2026
+              },
+              "oddsAvailable": false
+            }
+          }
+        },
+        {
           "gsisId": "00-0038576",
           "espnId": "4257188",
           "name": "Charlie Jones",
@@ -19144,118 +19031,6 @@
           }
         },
         {
-          "gsisId": "00-0040691",
-          "espnId": "4689114",
-          "name": "Jaxson Dart",
-          "team": "NYG",
-          "position": "QB",
-          "depth": "QB",
-          "jersey": "6",
-          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/n6uymxssgiicjmxkzxoc",
-          "depthRank": 3,
-          "yearsExp": 1,
-          "isRookie": false,
-          "prevTeam": "NYG",
-          "teamChanged": false,
-          "stats": {
-            "snapShare": 0.836,
-            "gamesPlayed": 14,
-            "rzTargets": 0,
-            "rzCarries": 22,
-            "tds": 9,
-            "statsSeason": 2025
-          },
-          "opponent": "SF",
-          "props": {
-            "atd": {
-              "probability": 0.0488,
-              "grade": "F",
-              "gradeLabel": "Avoid",
-              "dataConfidence": "full",
-              "isRookie": false,
-              "availability": {
-                "status": "unconfirmed",
-                "statusRaw": null,
-                "detail": null,
-                "note": null,
-                "factor": 1
-              },
-              "inputs": {
-                "tdRate": 0.643,
-                "rzPerGame": 1.57,
-                "snapShare": 0.836,
-                "gamesPlayed": 14,
-                "depthRank": 3,
-                "roleFactor": 0.1,
-                "roleSource": "depth-2026",
-                "historyFactor": 1,
-                "oppRzDefIndex": 1.054,
-                "oppRzDefFactor": 1.032,
-                "oppRzTdRateAllowed": 0.2028,
-                "sampleYear": 2025,
-                "rosterYear": 2026
-              },
-              "oddsAvailable": false
-            }
-          }
-        },
-        {
-          "gsisId": "00-0040172",
-          "espnId": "4431466",
-          "name": "Jordan Watkins",
-          "team": "SF",
-          "position": "WR",
-          "depth": "WR",
-          "jersey": "17",
-          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/agcwewjrj4dfssqkzksp",
-          "depthRank": 4,
-          "yearsExp": 1,
-          "isRookie": false,
-          "prevTeam": null,
-          "teamChanged": false,
-          "stats": {
-            "snapShare": 0,
-            "gamesPlayed": 0,
-            "rzTargets": 0,
-            "rzCarries": 0,
-            "tds": 0,
-            "statsSeason": null
-          },
-          "opponent": "NYG",
-          "props": {
-            "atd": {
-              "probability": 0.048,
-              "grade": "F",
-              "gradeLabel": "Avoid",
-              "dataConfidence": "no-history",
-              "isRookie": false,
-              "availability": {
-                "status": "questionable",
-                "statusRaw": "Questionable",
-                "detail": "Groin",
-                "note": "Watkins (groin) was a limited participant in Thursday's practice.",
-                "factor": 0.85
-              },
-              "inputs": {
-                "tdRate": 0,
-                "rzPerGame": 0,
-                "snapShare": 0,
-                "gamesPlayed": 0,
-                "depthRank": 4,
-                "roleFactor": 0.42,
-                "roleSource": "depth-2026",
-                "historyFactor": 0.55,
-                "oppRzDefIndex": 1.184,
-                "oppRzDefFactor": 1.11,
-                "oppRzTdRateAllowed": 0.2278,
-                "sampleYear": 2025,
-                "rosterYear": 2026
-              },
-              "oddsAvailable": false
-            }
-          }
-        },
-        {
           "gsisId": "00-0034867",
           "espnId": "3115928",
           "name": "Malik Turner",
@@ -19375,7 +19150,7 @@
           "position": "WR",
           "depth": "WR",
           "jersey": "80",
-          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/zbpneyb5ub21fazoityd",
+          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/wz31n6opyil361qpqr9h",
           "depthRank": 5,
           "yearsExp": 3,
           "isRookie": false,
@@ -19411,6 +19186,62 @@
                 "gamesPlayed": 3,
                 "depthRank": 5,
                 "roleFactor": 0.22,
+                "roleSource": "depth-2026",
+                "historyFactor": 1,
+                "oppRzDefIndex": 1.054,
+                "oppRzDefFactor": 1.032,
+                "oppRzTdRateAllowed": 0.2028,
+                "sampleYear": 2025,
+                "rosterYear": 2026
+              },
+              "oddsAvailable": false
+            }
+          }
+        },
+        {
+          "gsisId": "00-0031503",
+          "espnId": "2969939",
+          "name": "Jameis Winston",
+          "team": "NYG",
+          "position": "QB",
+          "depth": "QB",
+          "jersey": "19",
+          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/e5qyxnibbyawi0pvfpjl",
+          "depthRank": 2,
+          "yearsExp": 11,
+          "isRookie": false,
+          "prevTeam": "NYG",
+          "teamChanged": false,
+          "stats": {
+            "snapShare": 0.677,
+            "gamesPlayed": 3,
+            "rzTargets": 0,
+            "rzCarries": 2,
+            "tds": 2,
+            "statsSeason": 2025
+          },
+          "opponent": "SF",
+          "props": {
+            "atd": {
+              "probability": 0.0363,
+              "grade": "F",
+              "gradeLabel": "Avoid",
+              "dataConfidence": "full",
+              "isRookie": false,
+              "availability": {
+                "status": "active",
+                "statusRaw": "Active",
+                "detail": "active",
+                "note": "Winston (hamstring) doesn't have an injury designation for Sunday's game against the 49ers.",
+                "factor": 1
+              },
+              "inputs": {
+                "tdRate": 0.667,
+                "rzPerGame": 0.67,
+                "snapShare": 0.677,
+                "gamesPlayed": 3,
+                "depthRank": 2,
+                "roleFactor": 0.12,
                 "roleSource": "depth-2026",
                 "historyFactor": 1,
                 "oppRzDefIndex": 1.054,
@@ -19584,62 +19415,6 @@
                 "oppRzDefIndex": 1.184,
                 "oppRzDefFactor": 1.11,
                 "oppRzTdRateAllowed": 0.2278,
-                "sampleYear": 2025,
-                "rosterYear": 2026
-              },
-              "oddsAvailable": false
-            }
-          }
-        },
-        {
-          "gsisId": "00-0031503",
-          "espnId": "2969939",
-          "name": "Jameis Winston",
-          "team": "NYG",
-          "position": "QB",
-          "depth": "QB",
-          "jersey": "19",
-          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/e5qyxnibbyawi0pvfpjl",
-          "depthRank": 2,
-          "yearsExp": 11,
-          "isRookie": false,
-          "prevTeam": "NYG",
-          "teamChanged": false,
-          "stats": {
-            "snapShare": 0.677,
-            "gamesPlayed": 3,
-            "rzTargets": 0,
-            "rzCarries": 2,
-            "tds": 2,
-            "statsSeason": 2025
-          },
-          "opponent": "SF",
-          "props": {
-            "atd": {
-              "probability": 0.0309,
-              "grade": "F",
-              "gradeLabel": "Avoid",
-              "dataConfidence": "full",
-              "isRookie": false,
-              "availability": {
-                "status": "questionable",
-                "statusRaw": "Questionable",
-                "detail": "Hamstring",
-                "note": "Winston (hamstring) was a limited participant in Thursday's practice, Matt Citak of the Giants' official site reports.",
-                "factor": 0.85
-              },
-              "inputs": {
-                "tdRate": 0.667,
-                "rzPerGame": 0.67,
-                "snapShare": 0.677,
-                "gamesPlayed": 3,
-                "depthRank": 2,
-                "roleFactor": 0.12,
-                "roleSource": "depth-2026",
-                "historyFactor": 1,
-                "oppRzDefIndex": 1.054,
-                "oppRzDefFactor": 1.032,
-                "oppRzTdRateAllowed": 0.2028,
                 "sampleYear": 2025,
                 "rosterYear": 2026
               },
@@ -19934,7 +19709,7 @@
           "team": "NYG",
           "position": "WR",
           "depth": "WR",
-          "jersey": "38",
+          "jersey": "39",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/z31bqmrgzn9t5wsqtqoy",
           "depthRank": 7,
           "yearsExp": 1,
@@ -20544,6 +20319,62 @@
           }
         },
         {
+          "gsisId": "00-0038998",
+          "espnId": "4243322",
+          "name": "Jake Haener",
+          "team": "NYG",
+          "position": "QB",
+          "depth": "QB",
+          "jersey": "13",
+          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/gr8icpkbe8i8g9dh3nqp",
+          "depthRank": 3,
+          "yearsExp": 3,
+          "isRookie": false,
+          "prevTeam": "NO",
+          "teamChanged": true,
+          "stats": {
+            "snapShare": 0,
+            "gamesPlayed": 0,
+            "rzTargets": 0,
+            "rzCarries": 0,
+            "tds": 0,
+            "statsSeason": null
+          },
+          "opponent": "SF",
+          "props": {
+            "atd": {
+              "probability": 0.0085,
+              "grade": "F",
+              "gradeLabel": "Avoid",
+              "dataConfidence": "no-history",
+              "isRookie": false,
+              "availability": {
+                "status": "unconfirmed",
+                "statusRaw": null,
+                "detail": null,
+                "note": null,
+                "factor": 1
+              },
+              "inputs": {
+                "tdRate": 0,
+                "rzPerGame": 0,
+                "snapShare": 0,
+                "gamesPlayed": 0,
+                "depthRank": 3,
+                "roleFactor": 0.1,
+                "roleSource": "depth-2026",
+                "historyFactor": 0.55,
+                "oppRzDefIndex": 1.054,
+                "oppRzDefFactor": 1.032,
+                "oppRzTdRateAllowed": 0.2028,
+                "sampleYear": 2025,
+                "rosterYear": 2026
+              },
+              "oddsAvailable": false
+            }
+          }
+        },
+        {
           "gsisId": "00-0036972",
           "espnId": "4241464",
           "name": "Mac Jones",
@@ -20577,7 +20408,7 @@
                 "status": "questionable",
                 "statusRaw": "Questionable",
                 "detail": "Ankle",
-                "note": "Jones (ankle) was a limited participant in Thursday's practice.",
+                "note": "Brock Purdy won't travel with the 49ers ahead of Sunday's game against the Giants for personal reasons, Matt Barrows of The Athletic reports, leaving the team's quarterback situation unclear and Jones (ankle) an option to start in Week 13.",
                 "factor": 0.85
               },
               "inputs": {
@@ -20648,6 +20479,174 @@
                 "oppRzDefIndex": 1.054,
                 "oppRzDefFactor": 1.032,
                 "oppRzTdRateAllowed": 0.2028,
+                "sampleYear": 2025,
+                "rosterYear": 2026
+              },
+              "oddsAvailable": false
+            }
+          }
+        },
+        {
+          "gsisId": "00-0040691",
+          "espnId": "4689114",
+          "name": "Jaxson Dart",
+          "team": "NYG",
+          "position": "QB",
+          "depth": "QB",
+          "jersey": "6",
+          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/n6uymxssgiicjmxkzxoc",
+          "depthRank": 3,
+          "yearsExp": 1,
+          "isRookie": false,
+          "prevTeam": "NYG",
+          "teamChanged": false,
+          "stats": {
+            "snapShare": 0.836,
+            "gamesPlayed": 14,
+            "rzTargets": 0,
+            "rzCarries": 22,
+            "tds": 9,
+            "statsSeason": 2025
+          },
+          "opponent": "SF",
+          "props": {
+            "atd": {
+              "probability": 0,
+              "grade": "F",
+              "gradeLabel": "Out",
+              "dataConfidence": "full",
+              "isRookie": false,
+              "availability": {
+                "status": "out",
+                "statusRaw": "Injured Reserve",
+                "detail": "Knee - Meniscus",
+                "note": "Quarterbacks coach Brian Callahan said Friday that Dart is \"getting better\" in his recovery from MCL surgery on his left knee that he underwent in late September, Jordan Raanan of ESPN.com reports.",
+                "factor": 0
+              },
+              "inputs": {
+                "tdRate": 0.643,
+                "rzPerGame": 1.57,
+                "snapShare": 0.836,
+                "gamesPlayed": 14,
+                "depthRank": 3,
+                "roleFactor": 0.1,
+                "roleSource": "depth-2026",
+                "historyFactor": 1,
+                "oppRzDefIndex": 1.054,
+                "oppRzDefFactor": 1.032,
+                "oppRzTdRateAllowed": 0.2028,
+                "sampleYear": 2025,
+                "rosterYear": 2026
+              },
+              "oddsAvailable": false
+            }
+          }
+        },
+        {
+          "gsisId": "00-0040715",
+          "espnId": "4696981",
+          "name": "Cam Skattebo",
+          "team": "NYG",
+          "position": "RB",
+          "depth": "RB",
+          "jersey": "44",
+          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/hlggiqdfvj1f4kntkafr",
+          "depthRank": 1,
+          "yearsExp": 1,
+          "isRookie": false,
+          "prevTeam": "NYG",
+          "teamChanged": false,
+          "stats": {
+            "snapShare": 0.523,
+            "gamesPlayed": 8,
+            "rzTargets": 4,
+            "rzCarries": 24,
+            "tds": 7,
+            "statsSeason": 2025
+          },
+          "opponent": "SF",
+          "props": {
+            "atd": {
+              "probability": 0,
+              "grade": "F",
+              "gradeLabel": "Out",
+              "dataConfidence": "full",
+              "isRookie": false,
+              "availability": {
+                "status": "out",
+                "statusRaw": "Out",
+                "detail": "Calf",
+                "note": "Skattebo (calf) isn't practicing Friday for the third straight day, Jordan Raanan of ESPN.com reports.",
+                "factor": 0
+              },
+              "inputs": {
+                "tdRate": 0.875,
+                "rzPerGame": 3.5,
+                "snapShare": 0.523,
+                "gamesPlayed": 8,
+                "depthRank": 1,
+                "roleFactor": 1,
+                "roleSource": "depth-2026",
+                "historyFactor": 1,
+                "oppRzDefIndex": 1.054,
+                "oppRzDefFactor": 1.032,
+                "oppRzTdRateAllowed": 0.2028,
+                "sampleYear": 2025,
+                "rosterYear": 2026
+              },
+              "oddsAvailable": false
+            }
+          }
+        },
+        {
+          "gsisId": "00-0035719",
+          "espnId": "3126486",
+          "name": "Deebo Samuel Sr.",
+          "team": "SF",
+          "position": "WR",
+          "depth": "WR",
+          "jersey": "19",
+          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ntgyhqg6hq7fanhhsqiw",
+          "depthRank": 2,
+          "yearsExp": 7,
+          "isRookie": false,
+          "prevTeam": "WAS",
+          "teamChanged": true,
+          "stats": {
+            "snapShare": 0.722,
+            "gamesPlayed": 16,
+            "rzTargets": 13,
+            "rzCarries": 4,
+            "tds": 6,
+            "statsSeason": 2025
+          },
+          "opponent": "NYG",
+          "props": {
+            "atd": {
+              "probability": 0,
+              "grade": "F",
+              "gradeLabel": "Out",
+              "dataConfidence": "full",
+              "isRookie": false,
+              "availability": {
+                "status": "out",
+                "statusRaw": "Out",
+                "detail": "Shoulder",
+                "note": "Samuel (shoulder) has been ruled out for Sunday's game against the Giants, Adam Schefter of ESPN reports.",
+                "factor": 0
+              },
+              "inputs": {
+                "tdRate": 0.375,
+                "rzPerGame": 1.06,
+                "snapShare": 0.722,
+                "gamesPlayed": 16,
+                "depthRank": 2,
+                "roleFactor": 0.9,
+                "roleSource": "depth-2026",
+                "historyFactor": 1,
+                "oppRzDefIndex": 1.184,
+                "oppRzDefFactor": 1.11,
+                "oppRzTdRateAllowed": 0.2278,
                 "sampleYear": 2025,
                 "rosterYear": 2026
               },
@@ -21383,7 +21382,7 @@
                 "status": "questionable",
                 "statusRaw": "Questionable",
                 "detail": "Concussion",
-                "note": "Herbert (concussion) was a full participant in Friday's practice and is listed as questionable for Sunday's game against the Buccaneers, Noah Furtado of The Athletic reports.",
+                "note": "Herbert (concussion) is expected to start Sunday's game against the Buccaneers, Adam Schefter of ESPN reports.",
                 "factor": 0.85
               },
               "inputs": {
@@ -21495,7 +21494,7 @@
                 "status": "active",
                 "statusRaw": "Active",
                 "detail": "active",
-                "note": null,
+                "note": "Mitchell (knee) doesn't have an injury designation for Sunday's game at Tampa Bay.",
                 "factor": 1
               },
               "inputs": {
@@ -21663,7 +21662,7 @@
                 "status": "questionable",
                 "statusRaw": "Questionable",
                 "detail": "Back",
-                "note": "Harris (back) remained limited at practice Thursday.",
+                "note": "Harris (back) is listed as questionable for Sunday's game at Tampa Bay.",
                 "factor": 0.85
               },
               "inputs": {
@@ -22223,7 +22222,7 @@
                 "status": "questionable",
                 "statusRaw": "Questionable",
                 "detail": "Shoulder",
-                "note": "Njoku (shoulder) was a limited participant at the Chargers' practice Thursday, Omar Navarro of the team's official website reports.",
+                "note": "Njoku (shoulder)  is listed as questionable for Sunday's game at Tampa Bay.",
                 "factor": 0.85
               },
               "inputs": {
@@ -23399,7 +23398,7 @@
                 "status": "out",
                 "statusRaw": "Injured Reserve",
                 "detail": "Knee - PCL",
-                "note": "McMillan (knee/calf) was listed as a full participant in Wednesday's walkthrough practice.",
+                "note": "The Buccaneers are expected to active McMillan (knee/calf) from injured reserve ahead of Sunday's game against the Chargers, Tom Pelissero of Netflix reports.",
                 "factor": 0
               },
               "inputs": {
@@ -23455,7 +23454,7 @@
                 "status": "out",
                 "statusRaw": "Out",
                 "detail": "Concussion",
-                "note": "out",
+                "note": "Davis (concussion) has been ruled out for Sunday's game against the Bucs, Noah Furtado of The Athletic reports.",
                 "factor": 0
               },
               "inputs": {
@@ -23511,7 +23510,7 @@
                 "status": "out",
                 "statusRaw": "Out",
                 "detail": "Knee - MCL",
-                "note": "out",
+                "note": "Vidal (knee) has been ruled out for Sunday's game at Tampa Bay.",
                 "factor": 0
               },
               "inputs": {
@@ -23567,7 +23566,7 @@
                 "status": "out",
                 "statusRaw": "Out",
                 "detail": "Hamstring",
-                "note": "out",
+                "note": "Thompson (hamstring) has been ruled out for Sunday's game against the Bucs, Noah Furtado of The Athletic reports.",
                 "factor": 0
               },
               "inputs": {
@@ -24284,6 +24283,62 @@
           }
         },
         {
+          "gsisId": "00-0037252",
+          "espnId": "4367209",
+          "name": "Greg Dulcich",
+          "team": "MIA",
+          "position": "TE",
+          "depth": "TE",
+          "jersey": "85",
+          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/nzqdkcpzcnspgfpflxcu",
+          "depthRank": 1,
+          "yearsExp": 4,
+          "isRookie": false,
+          "prevTeam": "MIA",
+          "teamChanged": false,
+          "stats": {
+            "snapShare": 0.422,
+            "gamesPlayed": 10,
+            "rzTargets": 7,
+            "rzCarries": 1,
+            "tds": 1,
+            "statsSeason": 2025
+          },
+          "opponent": "DEN",
+          "props": {
+            "atd": {
+              "probability": 0.1087,
+              "grade": "D",
+              "gradeLabel": "Fade",
+              "dataConfidence": "full",
+              "isRookie": false,
+              "availability": {
+                "status": "active",
+                "statusRaw": "Active",
+                "detail": "active",
+                "note": "Dulcich (knee) doesn't have an injury designation for Sunday's game at Denver, David Furones of the South Florida Sun Sentinel reports.",
+                "factor": 1
+              },
+              "inputs": {
+                "tdRate": 0.1,
+                "rzPerGame": 0.8,
+                "snapShare": 0.422,
+                "gamesPlayed": 10,
+                "depthRank": 1,
+                "roleFactor": 1,
+                "roleSource": "depth-2026",
+                "historyFactor": 1,
+                "oppRzDefIndex": 0.737,
+                "oppRzDefFactor": 0.85,
+                "oppRzTdRateAllowed": 0.1419,
+                "sampleYear": 2025,
+                "rosterYear": 2026
+              },
+              "oddsAvailable": false
+            }
+          }
+        },
+        {
           "gsisId": "00-0033881",
           "espnId": "3051876",
           "name": "Evan Engram",
@@ -24388,62 +24443,6 @@
                 "oppRzDefIndex": 1.213,
                 "oppRzDefFactor": 1.128,
                 "oppRzTdRateAllowed": 0.2335,
-                "sampleYear": 2025,
-                "rosterYear": 2026
-              },
-              "oddsAvailable": false
-            }
-          }
-        },
-        {
-          "gsisId": "00-0037252",
-          "espnId": "4367209",
-          "name": "Greg Dulcich",
-          "team": "MIA",
-          "position": "TE",
-          "depth": "TE",
-          "jersey": "85",
-          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/nzqdkcpzcnspgfpflxcu",
-          "depthRank": 1,
-          "yearsExp": 4,
-          "isRookie": false,
-          "prevTeam": "MIA",
-          "teamChanged": false,
-          "stats": {
-            "snapShare": 0.422,
-            "gamesPlayed": 10,
-            "rzTargets": 7,
-            "rzCarries": 1,
-            "tds": 1,
-            "statsSeason": 2025
-          },
-          "opponent": "DEN",
-          "props": {
-            "atd": {
-              "probability": 0.0924,
-              "grade": "D",
-              "gradeLabel": "Fade",
-              "dataConfidence": "full",
-              "isRookie": false,
-              "availability": {
-                "status": "questionable",
-                "statusRaw": "Questionable",
-                "detail": "Knee",
-                "note": "Dulcich (knee) was a limited participant at practice Thursday, David Furones of the South Florida Sun Sentinel reports.",
-                "factor": 0.85
-              },
-              "inputs": {
-                "tdRate": 0.1,
-                "rzPerGame": 0.8,
-                "snapShare": 0.422,
-                "gamesPlayed": 10,
-                "depthRank": 1,
-                "roleFactor": 1,
-                "roleSource": "depth-2026",
-                "historyFactor": 1,
-                "oppRzDefIndex": 0.737,
-                "oppRzDefFactor": 0.85,
-                "oppRzTdRateAllowed": 0.1419,
                 "sampleYear": 2025,
                 "rosterYear": 2026
               },
@@ -26221,7 +26220,7 @@
                 "status": "out",
                 "statusRaw": "Injured Reserve",
                 "detail": "Foot",
-                "note": "Lohner (foot) has been ruled out for Friday's game against the Steelers.",
+                "note": "Lohner (foot) has been ruled out ahead of Sunday's game against the Dolphins, Aric DiLalla of the Broncos' official site reports.",
                 "factor": 0
               },
               "inputs": {
@@ -26277,7 +26276,7 @@
                 "status": "out",
                 "statusRaw": "Injured Reserve",
                 "detail": "Knee",
-                "note": "Harvey (knee) practiced fully Wednesday.",
+                "note": "Harvey (knee), who was a full participant in Friday's practice, is listed as questionable for Sunday's game against the Dolphins.",
                 "factor": 0
               },
               "inputs": {
@@ -26333,7 +26332,7 @@
                 "status": "out",
                 "statusRaw": "Injured Reserve",
                 "detail": "Abdomen",
-                "note": "Head coach Jeff Hafley said Friday that Willis (groin/core) has had a good week, including a good day Thursday, but the Dolphins are still employing a wait-and-see approach with regard to the QB's chances of returning from IR when he's eligible to do so after Week 13,  Travis Wingfield of the Dolphins' official site reports.",
+                "note": "Head coach Jeff Hafley said Friday that Willis (groin/core) has had a good week, including a good day Thursday, but the Dolphins are still employing a wait-and-see approach with regard to the QB's chances of returning from IR when he's eligible to do so after Week 13, Travis Wingfield of the Dolphins' official site reports.",
                 "factor": 0
               },
               "inputs": {
@@ -26389,7 +26388,7 @@
                 "status": "out",
                 "statusRaw": "Out",
                 "detail": "Quadriceps",
-                "note": "out",
+                "note": "Wayne (quadriceps) has been ruled out for Sunday's game against the Broncos, Barry Jackson of the Miami Herald reports.",
                 "factor": 0
               },
               "inputs": {
@@ -26546,6 +26545,62 @@
       },
       "players": [
         {
+          "gsisId": "00-0034844",
+          "espnId": "3929630",
+          "name": "Saquon Barkley",
+          "team": "PHI",
+          "position": "RB",
+          "depth": "RB",
+          "jersey": "26",
+          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/qcayrzjpura2zydszonh",
+          "depthRank": 1,
+          "yearsExp": 8,
+          "isRookie": false,
+          "prevTeam": "PHI",
+          "teamChanged": false,
+          "stats": {
+            "snapShare": 0.783,
+            "gamesPlayed": 16,
+            "rzTargets": 8,
+            "rzCarries": 44,
+            "tds": 9,
+            "statsSeason": 2025
+          },
+          "opponent": "ARI",
+          "props": {
+            "atd": {
+              "probability": 0.532,
+              "grade": "A",
+              "gradeLabel": "Elite",
+              "dataConfidence": "full",
+              "isRookie": false,
+              "availability": {
+                "status": "active",
+                "statusRaw": "Active",
+                "detail": "active",
+                "note": "Barkley (neck) said Friday that he's \"continuing to play through injury\" and won't be \"100 percent\" the rest of this season, Brooks Kubena of The Athletic reports.",
+                "factor": 1
+              },
+              "inputs": {
+                "tdRate": 0.563,
+                "rzPerGame": 3.25,
+                "snapShare": 0.783,
+                "gamesPlayed": 16,
+                "depthRank": 1,
+                "roleFactor": 1,
+                "roleSource": "depth-2026",
+                "historyFactor": 1,
+                "oppRzDefIndex": 1.105,
+                "oppRzDefFactor": 1.063,
+                "oppRzTdRateAllowed": 0.2126,
+                "sampleYear": 2025,
+                "rosterYear": 2026
+              },
+              "oddsAvailable": false
+            }
+          }
+        },
+        {
           "gsisId": "00-0037744",
           "espnId": "4361307",
           "name": "Trey McBride",
@@ -26602,62 +26657,6 @@
           }
         },
         {
-          "gsisId": "00-0034844",
-          "espnId": "3929630",
-          "name": "Saquon Barkley",
-          "team": "PHI",
-          "position": "RB",
-          "depth": "RB",
-          "jersey": "26",
-          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/qcayrzjpura2zydszonh",
-          "depthRank": 1,
-          "yearsExp": 8,
-          "isRookie": false,
-          "prevTeam": "PHI",
-          "teamChanged": false,
-          "stats": {
-            "snapShare": 0.783,
-            "gamesPlayed": 16,
-            "rzTargets": 8,
-            "rzCarries": 44,
-            "tds": 9,
-            "statsSeason": 2025
-          },
-          "opponent": "ARI",
-          "props": {
-            "atd": {
-              "probability": 0.4522,
-              "grade": "A",
-              "gradeLabel": "Elite",
-              "dataConfidence": "full",
-              "isRookie": false,
-              "availability": {
-                "status": "questionable",
-                "statusRaw": "Questionable",
-                "detail": "Neck",
-                "note": "Barkley (neck) said Friday that he's \"continuing to play through injury\" and won't be \"100 percent\" the rest of this season, Brooks Kubena of The Athletic reports.",
-                "factor": 0.85
-              },
-              "inputs": {
-                "tdRate": 0.563,
-                "rzPerGame": 3.25,
-                "snapShare": 0.783,
-                "gamesPlayed": 16,
-                "depthRank": 1,
-                "roleFactor": 1,
-                "roleSource": "depth-2026",
-                "historyFactor": 1,
-                "oppRzDefIndex": 1.105,
-                "oppRzDefFactor": 1.063,
-                "oppRzTdRateAllowed": 0.2126,
-                "sampleYear": 2025,
-                "rosterYear": 2026
-              },
-              "oddsAvailable": false
-            }
-          }
-        },
-        {
           "gsisId": "00-0037263",
           "espnId": "4373626",
           "name": "Tyler Allgeier",
@@ -26691,7 +26690,7 @@
                 "status": "active",
                 "statusRaw": "Active",
                 "detail": "active",
-                "note": "Allgeier tallied 21 carries for 83 yards and one catch (on one target) for 13 yards and one touchdown during Sunday's 27-17 defeat to the Commanders.",
+                "note": "Cardinals coach Mike LaFleur said Friday that he told Allgeier he'll need to \"put on that (Superman) cape again\" for Sunday's game against the Eagles, Howard Balzer of USA Today reports.",
                 "factor": 1
               },
               "inputs": {
@@ -26803,7 +26802,7 @@
                 "status": "questionable",
                 "statusRaw": "Questionable",
                 "detail": "questionable",
-                "note": "Smith (glute/elbow) was on the field warming up Friday for a second straight day, Brooks Kubena of The Athletic reports.",
+                "note": "Smith (glute/elbow) is listed as questionable for Sunday's contest at Arizona.",
                 "factor": 0.85
               },
               "inputs": {
@@ -26850,17 +26849,17 @@
           "opponent": "PHI",
           "props": {
             "atd": {
-              "probability": 0.1444,
+              "probability": 0.1699,
               "grade": "D",
               "gradeLabel": "Fade",
               "dataConfidence": "rookie",
               "isRookie": true,
               "availability": {
-                "status": "questionable",
-                "statusRaw": "Questionable",
-                "detail": "Quadriceps",
-                "note": "Wallace (quadriceps) was a limited participant in Thursday's practice, Zach Gershman of the Cardinals' official site reports.",
-                "factor": 0.85
+                "status": "active",
+                "statusRaw": "Active",
+                "detail": "active",
+                "note": "Wallace (quadriceps) doesn't have an injury designation for Sunday's game against Philadelphia.",
+                "factor": 1
               },
               "inputs": {
                 "tdRate": 0,
@@ -26874,62 +26873,6 @@
                 "oppRzDefIndex": 0.888,
                 "oppRzDefFactor": 0.933,
                 "oppRzTdRateAllowed": 0.1709,
-                "sampleYear": 2025,
-                "rosterYear": 2026
-              },
-              "oddsAvailable": false
-            }
-          }
-        },
-        {
-          "gsisId": "00-0034351",
-          "espnId": "3121023",
-          "name": "Dallas Goedert",
-          "team": "PHI",
-          "position": "TE",
-          "depth": "TE",
-          "jersey": "88",
-          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/bafepstxu7vvxb9v5vua",
-          "depthRank": 1,
-          "yearsExp": 8,
-          "isRookie": false,
-          "prevTeam": "PHI",
-          "teamChanged": false,
-          "stats": {
-            "snapShare": 0.846,
-            "gamesPlayed": 15,
-            "rzTargets": 15,
-            "rzCarries": 0,
-            "tds": 11,
-            "statsSeason": 2025
-          },
-          "opponent": "ARI",
-          "props": {
-            "atd": {
-              "probability": 0.1436,
-              "grade": "D",
-              "gradeLabel": "Fade",
-              "dataConfidence": "full",
-              "isRookie": false,
-              "availability": {
-                "status": "doubtful",
-                "statusRaw": "Doubtful",
-                "detail": "Shoulder",
-                "note": "Goedert (shoulder) wasn't on the field for Thursday's practice, Olivia Reiner of The Philadelphia Inquirer reports.",
-                "factor": 0.25
-              },
-              "inputs": {
-                "tdRate": 0.733,
-                "rzPerGame": 1,
-                "snapShare": 0.846,
-                "gamesPlayed": 15,
-                "depthRank": 1,
-                "roleFactor": 1,
-                "roleSource": "depth-2026",
-                "historyFactor": 1,
-                "oppRzDefIndex": 1.105,
-                "oppRzDefFactor": 1.063,
-                "oppRzTdRateAllowed": 0.2126,
                 "sampleYear": 2025,
                 "rosterYear": 2026
               },
@@ -27106,6 +27049,62 @@
           }
         },
         {
+          "gsisId": "00-0040586",
+          "espnId": "4685279",
+          "name": "Jaydon Blue",
+          "team": "PHI",
+          "position": "RB",
+          "depth": "RB",
+          "jersey": "30",
+          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/unb7f3lnt0ggohvovjpw",
+          "depthRank": 3,
+          "yearsExp": 1,
+          "isRookie": false,
+          "prevTeam": "DAL",
+          "teamChanged": true,
+          "stats": {
+            "snapShare": 0.256,
+            "gamesPlayed": 5,
+            "rzTargets": 0,
+            "rzCarries": 7,
+            "tds": 1,
+            "statsSeason": 2025
+          },
+          "opponent": "ARI",
+          "props": {
+            "atd": {
+              "probability": 0.0888,
+              "grade": "D",
+              "gradeLabel": "Fade",
+              "dataConfidence": "full",
+              "isRookie": false,
+              "availability": {
+                "status": "unconfirmed",
+                "statusRaw": null,
+                "detail": null,
+                "note": null,
+                "factor": 1
+              },
+              "inputs": {
+                "tdRate": 0.2,
+                "rzPerGame": 1.4,
+                "snapShare": 0.256,
+                "gamesPlayed": 5,
+                "depthRank": 3,
+                "roleFactor": 0.3,
+                "roleSource": "depth-2026",
+                "historyFactor": 1,
+                "oppRzDefIndex": 1.105,
+                "oppRzDefFactor": 1.063,
+                "oppRzTdRateAllowed": 0.2126,
+                "sampleYear": 2025,
+                "rosterYear": 2026
+              },
+              "oddsAvailable": false
+            }
+          }
+        },
+        {
           "gsisId": "00-0033891",
           "espnId": "3059722",
           "name": "Zay Jones",
@@ -27154,6 +27153,62 @@
                 "oppRzDefIndex": 0.888,
                 "oppRzDefFactor": 0.933,
                 "oppRzTdRateAllowed": 0.1709,
+                "sampleYear": 2025,
+                "rosterYear": 2026
+              },
+              "oddsAvailable": false
+            }
+          }
+        },
+        {
+          "gsisId": "00-0039746",
+          "espnId": "4431545",
+          "name": "Will Shipley",
+          "team": "PHI",
+          "position": "RB",
+          "depth": "RB",
+          "jersey": "28",
+          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/pvpaepncsdfgzdubkuhg",
+          "depthRank": 2,
+          "yearsExp": 2,
+          "isRookie": false,
+          "prevTeam": "PHI",
+          "teamChanged": false,
+          "stats": {
+            "snapShare": 0.125,
+            "gamesPlayed": 15,
+            "rzTargets": 1,
+            "rzCarries": 0,
+            "tds": 0,
+            "statsSeason": 2025
+          },
+          "opponent": "ARI",
+          "props": {
+            "atd": {
+              "probability": 0.0734,
+              "grade": "F",
+              "gradeLabel": "Avoid",
+              "dataConfidence": "full",
+              "isRookie": false,
+              "availability": {
+                "status": "active",
+                "statusRaw": "Active",
+                "detail": "active",
+                "note": "Shipley (foot) and Saquon Barkley (neck) have both been cleared to play Sunday at Arizona.",
+                "factor": 1
+              },
+              "inputs": {
+                "tdRate": 0,
+                "rzPerGame": 0.07,
+                "snapShare": 0.125,
+                "gamesPlayed": 15,
+                "depthRank": 2,
+                "roleFactor": 0.62,
+                "roleSource": "depth-2026",
+                "historyFactor": 1,
+                "oppRzDefIndex": 1.105,
+                "oppRzDefFactor": 1.063,
+                "oppRzTdRateAllowed": 0.2126,
                 "sampleYear": 2025,
                 "rosterYear": 2026
               },
@@ -27360,10 +27415,10 @@
               "dataConfidence": "full",
               "isRookie": false,
               "availability": {
-                "status": "active",
-                "statusRaw": "Active",
-                "detail": "active",
-                "note": "Cooper caught one of his two targets for 14 yards during the Eagles' win over the Cowboys on Thursday.",
+                "status": "unconfirmed",
+                "statusRaw": null,
+                "detail": null,
+                "note": null,
                 "factor": 1
               },
               "inputs": {
@@ -27373,62 +27428,6 @@
                 "gamesPlayed": 13,
                 "depthRank": 3,
                 "roleFactor": 0.72,
-                "roleSource": "depth-2026",
-                "historyFactor": 1,
-                "oppRzDefIndex": 1.105,
-                "oppRzDefFactor": 1.063,
-                "oppRzTdRateAllowed": 0.2126,
-                "sampleYear": 2025,
-                "rosterYear": 2026
-              },
-              "oddsAvailable": false
-            }
-          }
-        },
-        {
-          "gsisId": "00-0039746",
-          "espnId": "4431545",
-          "name": "Will Shipley",
-          "team": "PHI",
-          "position": "RB",
-          "depth": "RB",
-          "jersey": "28",
-          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/pvpaepncsdfgzdubkuhg",
-          "depthRank": 2,
-          "yearsExp": 2,
-          "isRookie": false,
-          "prevTeam": "PHI",
-          "teamChanged": false,
-          "stats": {
-            "snapShare": 0.125,
-            "gamesPlayed": 15,
-            "rzTargets": 1,
-            "rzCarries": 0,
-            "tds": 0,
-            "statsSeason": 2025
-          },
-          "opponent": "ARI",
-          "props": {
-            "atd": {
-              "probability": 0.0624,
-              "grade": "F",
-              "gradeLabel": "Avoid",
-              "dataConfidence": "full",
-              "isRookie": false,
-              "availability": {
-                "status": "questionable",
-                "statusRaw": "Questionable",
-                "detail": "Foot",
-                "note": "Shipley (foot) was a limited participant in Thursday's practice.",
-                "factor": 0.85
-              },
-              "inputs": {
-                "tdRate": 0,
-                "rzPerGame": 0.07,
-                "snapShare": 0.125,
-                "gamesPlayed": 15,
-                "depthRank": 2,
-                "roleFactor": 0.62,
                 "roleSource": "depth-2026",
                 "historyFactor": 1,
                 "oppRzDefIndex": 1.105,
@@ -27640,10 +27639,10 @@
               "dataConfidence": "full",
               "isRookie": false,
               "availability": {
-                "status": "unconfirmed",
-                "statusRaw": null,
-                "detail": null,
-                "note": null,
+                "status": "active",
+                "statusRaw": "Active",
+                "detail": "active",
+                "note": "Hull and Jerome Ford will operate in elevated roles in the backfield behind Tyler Allgeier for Sunday's game against the Eagles due to the absences of Bam Knight (back) and Jeremiyah Love (ankle, IR), Howard Balzer of USA Today reports.",
                 "factor": 1
               },
               "inputs": {
@@ -27770,62 +27769,6 @@
                 "oppRzDefIndex": 0.888,
                 "oppRzDefFactor": 0.933,
                 "oppRzTdRateAllowed": 0.1709,
-                "sampleYear": 2025,
-                "rosterYear": 2026
-              },
-              "oddsAvailable": false
-            }
-          }
-        },
-        {
-          "gsisId": "00-0036389",
-          "espnId": "4040715",
-          "name": "Jalen Hurts",
-          "team": "PHI",
-          "position": "QB",
-          "depth": "QB",
-          "jersey": "1",
-          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/xow5yvxjeqa6witmofmp",
-          "depthRank": 4,
-          "yearsExp": 6,
-          "isRookie": false,
-          "prevTeam": "PHI",
-          "teamChanged": false,
-          "stats": {
-            "snapShare": 0.976,
-            "gamesPlayed": 16,
-            "rzTargets": 0,
-            "rzCarries": 27,
-            "tds": 8,
-            "statsSeason": 2025
-          },
-          "opponent": "ARI",
-          "props": {
-            "atd": {
-              "probability": 0.0416,
-              "grade": "F",
-              "gradeLabel": "Avoid",
-              "dataConfidence": "full",
-              "isRookie": false,
-              "availability": {
-                "status": "unconfirmed",
-                "statusRaw": null,
-                "detail": null,
-                "note": null,
-                "factor": 1
-              },
-              "inputs": {
-                "tdRate": 0.5,
-                "rzPerGame": 1.69,
-                "snapShare": 0.976,
-                "gamesPlayed": 16,
-                "depthRank": 4,
-                "roleFactor": 0.1,
-                "roleSource": "depth-2026",
-                "historyFactor": 1,
-                "oppRzDefIndex": 1.105,
-                "oppRzDefFactor": 1.063,
-                "oppRzTdRateAllowed": 0.2126,
                 "sampleYear": 2025,
                 "rosterYear": 2026
               },
@@ -29155,7 +29098,7 @@
                 "status": "active",
                 "statusRaw": "Active",
                 "detail": "active",
-                "note": "Slovis will start Sunday's game against the Eagles, Darren Urban of CardsChatter reports.",
+                "note": "Slovis will start Sunday's game against the Eagles, Darren Urban of the Cardinals' official site reports.",
                 "factor": 1
               },
               "inputs": {
@@ -29208,10 +29151,10 @@
               "dataConfidence": "rookie",
               "isRookie": true,
               "availability": {
-                "status": "active",
-                "statusRaw": "Active",
-                "detail": "active",
-                "note": "Aguilar (coach's decision) is inactive but will serve as the emergency third quarterback against the Commanders on Sunday, Darren Urban of the Cardinals' official site reports.",
+                "status": "unconfirmed",
+                "statusRaw": null,
+                "detail": null,
+                "note": null,
                 "factor": 1
               },
               "inputs": {
@@ -29435,7 +29378,7 @@
                 "status": "out",
                 "statusRaw": "Out",
                 "detail": "Back",
-                "note": "Knight (back) has been ruled out for Sunday's game against Philadelphia, leaving Tyler Allgeier, Evan Hull and Jerome Ford as Arizona's healthy running backs, de reports.",
+                "note": "Knight (back) has been ruled out for Sunday's game against Philadelphia, leaving Tyler Allgeier, Evan Hull and Jerome Ford as Arizona's healthy running backs, Darren Urban of the Cardinals' official site reports.",
                 "factor": 0
               },
               "inputs": {
@@ -29491,7 +29434,7 @@
                 "status": "out",
                 "statusRaw": "Injured Reserve",
                 "detail": "Ankle",
-                "note": "Love (ankle) was a limited participant in Thursday's practice, Zach Gershman of the Cardinals' official site reports.",
+                "note": "Head coach Mike LaFleur said Friday that Love \"looked good\" in his return to practice this week, Josh Weinfuss of ESPN.com reports.",
                 "factor": 0
               },
               "inputs": {
@@ -29570,6 +29513,118 @@
           }
         },
         {
+          "gsisId": "00-0034351",
+          "espnId": "3121023",
+          "name": "Dallas Goedert",
+          "team": "PHI",
+          "position": "TE",
+          "depth": "TE",
+          "jersey": "88",
+          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/bafepstxu7vvxb9v5vua",
+          "depthRank": 1,
+          "yearsExp": 8,
+          "isRookie": false,
+          "prevTeam": "PHI",
+          "teamChanged": false,
+          "stats": {
+            "snapShare": 0.846,
+            "gamesPlayed": 15,
+            "rzTargets": 15,
+            "rzCarries": 0,
+            "tds": 11,
+            "statsSeason": 2025
+          },
+          "opponent": "ARI",
+          "props": {
+            "atd": {
+              "probability": 0,
+              "grade": "F",
+              "gradeLabel": "Out",
+              "dataConfidence": "full",
+              "isRookie": false,
+              "availability": {
+                "status": "out",
+                "statusRaw": "Out",
+                "detail": "Shoulder",
+                "note": "Goedert (shoulder) has been ruled out for Sunday's contest in Arizona.",
+                "factor": 0
+              },
+              "inputs": {
+                "tdRate": 0.733,
+                "rzPerGame": 1,
+                "snapShare": 0.846,
+                "gamesPlayed": 15,
+                "depthRank": 1,
+                "roleFactor": 1,
+                "roleSource": "depth-2026",
+                "historyFactor": 1,
+                "oppRzDefIndex": 1.105,
+                "oppRzDefFactor": 1.063,
+                "oppRzTdRateAllowed": 0.2126,
+                "sampleYear": 2025,
+                "rosterYear": 2026
+              },
+              "oddsAvailable": false
+            }
+          }
+        },
+        {
+          "gsisId": "00-0036389",
+          "espnId": "4040715",
+          "name": "Jalen Hurts",
+          "team": "PHI",
+          "position": "QB",
+          "depth": "QB",
+          "jersey": "1",
+          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/xow5yvxjeqa6witmofmp",
+          "depthRank": 4,
+          "yearsExp": 6,
+          "isRookie": false,
+          "prevTeam": "PHI",
+          "teamChanged": false,
+          "stats": {
+            "snapShare": 0.976,
+            "gamesPlayed": 16,
+            "rzTargets": 0,
+            "rzCarries": 27,
+            "tds": 8,
+            "statsSeason": 2025
+          },
+          "opponent": "ARI",
+          "props": {
+            "atd": {
+              "probability": 0,
+              "grade": "F",
+              "gradeLabel": "Out",
+              "dataConfidence": "full",
+              "isRookie": false,
+              "availability": {
+                "status": "out",
+                "statusRaw": "Injured Reserve",
+                "detail": "Calf",
+                "note": "The NFL and NFLPA have launched an independent review of how the Eagles handled Hurts' blood clot diagnosis, Brooks Kubena, Jonathan Jones and Zach Berman of The Athletic report.",
+                "factor": 0
+              },
+              "inputs": {
+                "tdRate": 0.5,
+                "rzPerGame": 1.69,
+                "snapShare": 0.976,
+                "gamesPlayed": 16,
+                "depthRank": 4,
+                "roleFactor": 0.1,
+                "roleSource": "depth-2026",
+                "historyFactor": 1,
+                "oppRzDefIndex": 1.105,
+                "oppRzDefFactor": 1.063,
+                "oppRzTdRateAllowed": 0.2126,
+                "sampleYear": 2025,
+                "rosterYear": 2026
+              },
+              "oddsAvailable": false
+            }
+          }
+        },
+        {
           "gsisId": "00-0038555",
           "espnId": "4429013",
           "name": "Tank Bigsby",
@@ -29603,7 +29658,7 @@
                 "status": "out",
                 "statusRaw": "Injured Reserve",
                 "detail": "Abdomen",
-                "note": "Bigsby (abdomen) was a limited participant in Thursday's practice.",
+                "note": "Bigsby (abdomen) is listed as doubtful for Sunday's game at Arizona.",
                 "factor": 0
               },
               "inputs": {
@@ -30159,7 +30214,7 @@
           "position": "QB",
           "depth": "QB",
           "jersey": "8",
-          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/za7cynvpwlsro1tsaijk",
+          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/flrd5rbq2tiqee9qoddi",
           "depthRank": 1,
           "yearsExp": 14,
           "isRookie": false,
@@ -30969,7 +31024,7 @@
                 "status": "questionable",
                 "statusRaw": "Questionable",
                 "detail": "Groin",
-                "note": "Price (groin) did not participate in practice Thursday.",
+                "note": "Price (groin) is listed as questionable for Sunday's game against the Panthers, Craig Peters of the Vikings' official site reports.",
                 "factor": 0.85
               },
               "inputs": {
@@ -32615,7 +32670,7 @@
                 "status": "active",
                 "statusRaw": "Active",
                 "detail": "active",
-                "note": "Cook (illness) was a full participant at Friday's practice and doesn't have an injury designation for Sunday's game against the Patriots.",
+                "note": "Cook (illness) returned to practice Friday, Matt Parrino of The Syracuse Post-Standard reports.",
                 "factor": 1
               },
               "inputs": {
@@ -33119,7 +33174,7 @@
                 "status": "active",
                 "statusRaw": "Active",
                 "detail": "active",
-                "note": "Hollins (ankle) was a limited participant at the Patriots' practice Thursday.",
+                "note": "Hollins (ankle) was a full practice participant Friday and doesn't have an injury designation for Sunday's game against Buffalo.",
                 "factor": 1
               },
               "inputs": {
@@ -35079,7 +35134,7 @@
                 "status": "out",
                 "statusRaw": "Injured Reserve",
                 "detail": "Shoulder",
-                "note": "Coach Mike Vrabel said Friday that Doubs (shoulder) is questionable for Sunday's game against the Bills, Mark Daniels of MassLive.com reports.",
+                "note": "The Patriots are expected to activate Doubs (shoulder) from injured reserve Saturday, Tom Pelissero of Netflix reports.",
                 "factor": 0
               },
               "inputs": {
@@ -35437,7 +35492,7 @@
                 "status": "active",
                 "statusRaw": "Active",
                 "detail": "active",
-                "note": "Metcalf (groin) was on the field during the portion of Friday's practice open to the media, Nick Farabaugh of Steelers Now reports.",
+                "note": "Metcalf (groin) does not have an injury designation for Sunday's game against the Texans.",
                 "factor": 1
               },
               "inputs": {
@@ -35484,17 +35539,17 @@
           "opponent": "PIT",
           "props": {
             "atd": {
-              "probability": 0.3377,
+              "probability": 0.3973,
               "grade": "B",
               "gradeLabel": "Strong",
               "dataConfidence": "full",
               "isRookie": false,
               "availability": {
-                "status": "questionable",
-                "statusRaw": "Questionable",
-                "detail": "Foot",
-                "note": "Montgomery (foot) was listed as a limited participant in Thursday's practice.",
-                "factor": 0.85
+                "status": "active",
+                "statusRaw": "Active",
+                "detail": "active",
+                "note": "Montgomery (foot) was a full participant at Friday's practice and does not have an injury designation for Sunday's game against the Steelers.",
+                "factor": 1
               },
               "inputs": {
                 "tdRate": 0.471,
@@ -35549,7 +35604,7 @@
                 "status": "questionable",
                 "statusRaw": "Questionable",
                 "detail": "Foot",
-                "note": "Pittman (foot) said Friday that he was limited at practice Thursday because it was a rest day for him, Ray Fittipaldo of the Pittsburgh Post-Gazette reports.",
+                "note": "Pittman (foot) practiced fully Friday, but he is listed as questionable for Sunday night's game against the Texans.",
                 "factor": 0.85
               },
               "inputs": {
@@ -35602,10 +35657,10 @@
               "dataConfidence": "full",
               "isRookie": false,
               "availability": {
-                "status": "active",
-                "statusRaw": "Active",
-                "detail": "active",
-                "note": "Dowdle carried the ball 11 times for 71 yards in Friday's 27-5 win over the Broncos.",
+                "status": "unconfirmed",
+                "statusRaw": null,
+                "detail": null,
+                "note": null,
                 "factor": 1
               },
               "inputs": {
@@ -35717,7 +35772,7 @@
                 "status": "questionable",
                 "statusRaw": "Questionable",
                 "detail": "Illness",
-                "note": "Freiermuth didn't practice Thursday due to an illness, Brooke Pryor of ESPN.com reports.",
+                "note": "Freiermuth (illness) practiced fully Friday, but he is listed as questionable for Sunday night's game against the Texans.",
                 "factor": 0.85
               },
               "inputs": {
@@ -35829,7 +35884,7 @@
                 "status": "questionable",
                 "statusRaw": "Questionable",
                 "detail": "Hamstring",
-                "note": "Harrison (hamstring) is not practicing Friday, Aaron Wilson of KPRC 2 Houston reports.",
+                "note": "Harrison (hamstring) is questionable for Sunday's game against the Steelers but is expected to play, Aaron Wilson of KPRC 2 Houston reports.",
                 "factor": 0.85
               },
               "inputs": {
@@ -35964,62 +36019,6 @@
           }
         },
         {
-          "gsisId": "00-0038608",
-          "espnId": "4429022",
-          "name": "Kayshon Boutte",
-          "team": "HOU",
-          "position": "WR",
-          "depth": "WR",
-          "jersey": "14",
-          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/afjemks6p7md28t57f0g",
-          "depthRank": 4,
-          "yearsExp": 3,
-          "isRookie": false,
-          "prevTeam": "NE",
-          "teamChanged": true,
-          "stats": {
-            "snapShare": 0.675,
-            "gamesPlayed": 14,
-            "rzTargets": 4,
-            "rzCarries": 0,
-            "tds": 6,
-            "statsSeason": 2025
-          },
-          "opponent": "PIT",
-          "props": {
-            "atd": {
-              "probability": 0.1158,
-              "grade": "D",
-              "gradeLabel": "Fade",
-              "dataConfidence": "full",
-              "isRookie": false,
-              "availability": {
-                "status": "questionable",
-                "statusRaw": "Questionable",
-                "detail": "Hip",
-                "note": "Boutte (hip) remained sidelined at practice Thursday, Jonathan M. Alexander of the Houston Chronicle reports.",
-                "factor": 0.85
-              },
-              "inputs": {
-                "tdRate": 0.429,
-                "rzPerGame": 0.29,
-                "snapShare": 0.675,
-                "gamesPlayed": 14,
-                "depthRank": 4,
-                "roleFactor": 0.42,
-                "roleSource": "depth-2026",
-                "historyFactor": 1,
-                "oppRzDefIndex": 0.861,
-                "oppRzDefFactor": 0.917,
-                "oppRzTdRateAllowed": 0.1657,
-                "sampleYear": 2025,
-                "rosterYear": 2026
-              },
-              "oddsAvailable": false
-            }
-          }
-        },
-        {
           "gsisId": "00-0036554",
           "espnId": "4258173",
           "name": "Nico Collins",
@@ -36050,10 +36049,10 @@
               "dataConfidence": "no-history",
               "isRookie": false,
               "availability": {
-                "status": "active",
-                "statusRaw": "Active",
-                "detail": "active",
-                "note": "Collins caught six of eight targets for 102 yards in Sunday's 26-23 overtime win over the Ravens.",
+                "status": "unconfirmed",
+                "statusRaw": null,
+                "detail": null,
+                "note": null,
                 "factor": 1
               },
               "inputs": {
@@ -36218,10 +36217,10 @@
               "dataConfidence": "full",
               "isRookie": false,
               "availability": {
-                "status": "active",
-                "statusRaw": "Active",
-                "detail": "active",
-                "note": "Stroud completed 26 of 42 passes for 346 yards and two touchdowns in Sunday's 26-23 overtime win over the Ravens. He added 27 rushing yards on five carries.",
+                "status": "unconfirmed",
+                "statusRaw": null,
+                "detail": null,
+                "note": null,
                 "factor": 1
               },
               "inputs": {
@@ -37532,62 +37531,6 @@
           }
         },
         {
-          "gsisId": "00-0038977",
-          "espnId": "4366031",
-          "name": "Tank Dell",
-          "team": "HOU",
-          "position": "WR",
-          "depth": "WR",
-          "jersey": "1",
-          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/nwfuoyhr6o2urgwox2nb",
-          "depthRank": 5,
-          "yearsExp": 3,
-          "isRookie": false,
-          "prevTeam": "HOU",
-          "teamChanged": false,
-          "stats": {
-            "snapShare": 0,
-            "gamesPlayed": 0,
-            "rzTargets": 0,
-            "rzCarries": 0,
-            "tds": 0,
-            "statsSeason": null
-          },
-          "opponent": "PIT",
-          "props": {
-            "atd": {
-              "probability": 0.0244,
-              "grade": "F",
-              "gradeLabel": "Avoid",
-              "dataConfidence": "no-history",
-              "isRookie": false,
-              "availability": {
-                "status": "active",
-                "statusRaw": "Active",
-                "detail": "active",
-                "note": "Dell caught four of six targets for 64 yards in Sunday's 26-23 overtime win over Baltimore.",
-                "factor": 1
-              },
-              "inputs": {
-                "tdRate": 0,
-                "rzPerGame": 0,
-                "snapShare": 0,
-                "gamesPlayed": 0,
-                "depthRank": 5,
-                "roleFactor": 0.22,
-                "roleSource": "depth-2026",
-                "historyFactor": 0.55,
-                "oppRzDefIndex": 0.861,
-                "oppRzDefFactor": 0.917,
-                "oppRzTdRateAllowed": 0.1657,
-                "sampleYear": 2025,
-                "rosterYear": 2026
-              },
-              "oddsAvailable": false
-            }
-          }
-        },
-        {
           "gsisId": "00-0040049",
           "espnId": null,
           "name": "Josh Kelly",
@@ -37618,10 +37561,10 @@
               "dataConfidence": "no-history",
               "isRookie": false,
               "availability": {
-                "status": "unconfirmed",
-                "statusRaw": null,
-                "detail": null,
-                "note": null,
+                "status": "active",
+                "statusRaw": "Active",
+                "detail": "active",
+                "note": "The Texans elevated Kelly from the practice squad to the active roster Saturday.",
                 "factor": 1
               },
               "inputs": {
@@ -37700,6 +37643,62 @@
           }
         },
         {
+          "gsisId": "00-0038977",
+          "espnId": "4366031",
+          "name": "Tank Dell",
+          "team": "HOU",
+          "position": "WR",
+          "depth": "WR",
+          "jersey": "1",
+          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/nwfuoyhr6o2urgwox2nb",
+          "depthRank": 5,
+          "yearsExp": 3,
+          "isRookie": false,
+          "prevTeam": "HOU",
+          "teamChanged": false,
+          "stats": {
+            "snapShare": 0,
+            "gamesPlayed": 0,
+            "rzTargets": 0,
+            "rzCarries": 0,
+            "tds": 0,
+            "statsSeason": null
+          },
+          "opponent": "PIT",
+          "props": {
+            "atd": {
+              "probability": 0.0207,
+              "grade": "F",
+              "gradeLabel": "Avoid",
+              "dataConfidence": "no-history",
+              "isRookie": false,
+              "availability": {
+                "status": "questionable",
+                "statusRaw": "Questionable",
+                "detail": "Shoulder",
+                "note": "Dell (shoulder) was added to Houston's injury report Friday, as he's listed as questionable for Sunday's game at Pittsburgh after logging a limited practice.",
+                "factor": 0.85
+              },
+              "inputs": {
+                "tdRate": 0,
+                "rzPerGame": 0,
+                "snapShare": 0,
+                "gamesPlayed": 0,
+                "depthRank": 5,
+                "roleFactor": 0.22,
+                "roleSource": "depth-2026",
+                "historyFactor": 0.55,
+                "oppRzDefIndex": 0.861,
+                "oppRzDefFactor": 0.917,
+                "oppRzTdRateAllowed": 0.1657,
+                "sampleYear": 2025,
+                "rosterYear": 2026
+              },
+              "oddsAvailable": false
+            }
+          }
+        },
+        {
           "gsisId": "00-0033854",
           "espnId": "2983509",
           "name": "Dare Ogunbowale",
@@ -37743,62 +37742,6 @@
                 "gamesPlayed": 16,
                 "depthRank": 4,
                 "roleFactor": 0.15,
-                "roleSource": "depth-2026",
-                "historyFactor": 1,
-                "oppRzDefIndex": 0.861,
-                "oppRzDefFactor": 0.917,
-                "oppRzTdRateAllowed": 0.1657,
-                "sampleYear": 2025,
-                "rosterYear": 2026
-              },
-              "oddsAvailable": false
-            }
-          }
-        },
-        {
-          "gsisId": "00-0038519",
-          "espnId": "4372716",
-          "name": "Nikko Remigio",
-          "team": "HOU",
-          "position": "WR",
-          "depth": "WR",
-          "jersey": "88",
-          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/n6b1tsy32fswbd0xgsim",
-          "depthRank": 6,
-          "yearsExp": 3,
-          "isRookie": false,
-          "prevTeam": "KC",
-          "teamChanged": true,
-          "stats": {
-            "snapShare": 0.051,
-            "gamesPlayed": 9,
-            "rzTargets": 0,
-            "rzCarries": 0,
-            "tds": 0,
-            "statsSeason": 2025
-          },
-          "opponent": "PIT",
-          "props": {
-            "atd": {
-              "probability": 0.0177,
-              "grade": "F",
-              "gradeLabel": "Avoid",
-              "dataConfidence": "full",
-              "isRookie": false,
-              "availability": {
-                "status": "questionable",
-                "statusRaw": "Questionable",
-                "detail": "Concussion",
-                "note": "Remigio (concussion) did not participate in Wednesday's practice.",
-                "factor": 0.85
-              },
-              "inputs": {
-                "tdRate": 0,
-                "rzPerGame": 0,
-                "snapShare": 0.051,
-                "gamesPlayed": 9,
-                "depthRank": 6,
-                "roleFactor": 0.22,
                 "roleSource": "depth-2026",
                 "historyFactor": 1,
                 "oppRzDefIndex": 0.861,
@@ -37980,6 +37923,62 @@
           }
         },
         {
+          "gsisId": "00-0036556",
+          "espnId": "4362504",
+          "name": "Brevin Jordan",
+          "team": "HOU",
+          "position": "TE",
+          "depth": "TE",
+          "jersey": "9",
+          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/lmgxgwoaxzrx1jbjkiwa",
+          "depthRank": 3,
+          "yearsExp": 5,
+          "isRookie": false,
+          "prevTeam": "HOU",
+          "teamChanged": false,
+          "stats": {
+            "snapShare": 0,
+            "gamesPlayed": 0,
+            "rzTargets": 0,
+            "rzCarries": 0,
+            "tds": 0,
+            "statsSeason": null
+          },
+          "opponent": "PIT",
+          "props": {
+            "atd": {
+              "probability": 0.0161,
+              "grade": "F",
+              "gradeLabel": "Avoid",
+              "dataConfidence": "no-history",
+              "isRookie": false,
+              "availability": {
+                "status": "active",
+                "statusRaw": "Active",
+                "detail": "active",
+                "note": "Jordan (finger/foot) does not carry an official injury designation ahead of Sunday's game at Pittsburgh.",
+                "factor": 1
+              },
+              "inputs": {
+                "tdRate": 0,
+                "rzPerGame": 0,
+                "snapShare": 0,
+                "gamesPlayed": 0,
+                "depthRank": 3,
+                "roleFactor": 0.2,
+                "roleSource": "depth-2026",
+                "historyFactor": 0.55,
+                "oppRzDefIndex": 0.861,
+                "oppRzDefFactor": 0.917,
+                "oppRzTdRateAllowed": 0.1657,
+                "sampleYear": 2025,
+                "rosterYear": 2026
+              },
+              "oddsAvailable": false
+            }
+          }
+        },
+        {
           "gsisId": "00-0039359",
           "espnId": "4426496",
           "name": "Cade Stover",
@@ -38025,62 +38024,6 @@
                 "roleFactor": 0.2,
                 "roleSource": "depth-2026",
                 "historyFactor": 1,
-                "oppRzDefIndex": 0.861,
-                "oppRzDefFactor": 0.917,
-                "oppRzTdRateAllowed": 0.1657,
-                "sampleYear": 2025,
-                "rosterYear": 2026
-              },
-              "oddsAvailable": false
-            }
-          }
-        },
-        {
-          "gsisId": "00-0036556",
-          "espnId": "4362504",
-          "name": "Brevin Jordan",
-          "team": "HOU",
-          "position": "TE",
-          "depth": "TE",
-          "jersey": "9",
-          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/lmgxgwoaxzrx1jbjkiwa",
-          "depthRank": 3,
-          "yearsExp": 5,
-          "isRookie": false,
-          "prevTeam": "HOU",
-          "teamChanged": false,
-          "stats": {
-            "snapShare": 0,
-            "gamesPlayed": 0,
-            "rzTargets": 0,
-            "rzCarries": 0,
-            "tds": 0,
-            "statsSeason": null
-          },
-          "opponent": "PIT",
-          "props": {
-            "atd": {
-              "probability": 0.0137,
-              "grade": "F",
-              "gradeLabel": "Avoid",
-              "dataConfidence": "no-history",
-              "isRookie": false,
-              "availability": {
-                "status": "questionable",
-                "statusRaw": "Questionable",
-                "detail": "Finger",
-                "note": "Jordan (finger/foot) was listed as a limited participant in Wednesday's practice.",
-                "factor": 0.85
-              },
-              "inputs": {
-                "tdRate": 0,
-                "rzPerGame": 0,
-                "snapShare": 0,
-                "gamesPlayed": 0,
-                "depthRank": 3,
-                "roleFactor": 0.2,
-                "roleSource": "depth-2026",
-                "historyFactor": 0.55,
                 "oppRzDefIndex": 0.861,
                 "oppRzDefFactor": 0.917,
                 "oppRzTdRateAllowed": 0.1657,
@@ -38249,6 +38192,118 @@
                 "roleFactor": 0.1,
                 "roleSource": "depth-2026",
                 "historyFactor": 0.55,
+                "oppRzDefIndex": 0.861,
+                "oppRzDefFactor": 0.917,
+                "oppRzTdRateAllowed": 0.1657,
+                "sampleYear": 2025,
+                "rosterYear": 2026
+              },
+              "oddsAvailable": false
+            }
+          }
+        },
+        {
+          "gsisId": "00-0038519",
+          "espnId": "4372716",
+          "name": "Nikko Remigio",
+          "team": "HOU",
+          "position": "WR",
+          "depth": "WR",
+          "jersey": "88",
+          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/n6b1tsy32fswbd0xgsim",
+          "depthRank": 6,
+          "yearsExp": 3,
+          "isRookie": false,
+          "prevTeam": "KC",
+          "teamChanged": true,
+          "stats": {
+            "snapShare": 0.051,
+            "gamesPlayed": 9,
+            "rzTargets": 0,
+            "rzCarries": 0,
+            "tds": 0,
+            "statsSeason": 2025
+          },
+          "opponent": "PIT",
+          "props": {
+            "atd": {
+              "probability": 0,
+              "grade": "F",
+              "gradeLabel": "Out",
+              "dataConfidence": "full",
+              "isRookie": false,
+              "availability": {
+                "status": "out",
+                "statusRaw": "Out",
+                "detail": "Concussion",
+                "note": "Remigio (concussion) has been ruled out for Sunday's game against the Steelers.",
+                "factor": 0
+              },
+              "inputs": {
+                "tdRate": 0,
+                "rzPerGame": 0,
+                "snapShare": 0.051,
+                "gamesPlayed": 9,
+                "depthRank": 6,
+                "roleFactor": 0.22,
+                "roleSource": "depth-2026",
+                "historyFactor": 1,
+                "oppRzDefIndex": 0.861,
+                "oppRzDefFactor": 0.917,
+                "oppRzTdRateAllowed": 0.1657,
+                "sampleYear": 2025,
+                "rosterYear": 2026
+              },
+              "oddsAvailable": false
+            }
+          }
+        },
+        {
+          "gsisId": "00-0038608",
+          "espnId": "4429022",
+          "name": "Kayshon Boutte",
+          "team": "HOU",
+          "position": "WR",
+          "depth": "WR",
+          "jersey": "14",
+          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/afjemks6p7md28t57f0g",
+          "depthRank": 4,
+          "yearsExp": 3,
+          "isRookie": false,
+          "prevTeam": "NE",
+          "teamChanged": true,
+          "stats": {
+            "snapShare": 0.675,
+            "gamesPlayed": 14,
+            "rzTargets": 4,
+            "rzCarries": 0,
+            "tds": 6,
+            "statsSeason": 2025
+          },
+          "opponent": "PIT",
+          "props": {
+            "atd": {
+              "probability": 0,
+              "grade": "F",
+              "gradeLabel": "Out",
+              "dataConfidence": "full",
+              "isRookie": false,
+              "availability": {
+                "status": "out",
+                "statusRaw": "Out",
+                "detail": "Hip",
+                "note": "Boutte (hip) has been ruled out for Sunday night's game against the Steelers.",
+                "factor": 0
+              },
+              "inputs": {
+                "tdRate": 0.429,
+                "rzPerGame": 0.29,
+                "snapShare": 0.675,
+                "gamesPlayed": 14,
+                "depthRank": 4,
+                "roleFactor": 0.42,
+                "roleSource": "depth-2026",
+                "historyFactor": 1,
                 "oppRzDefIndex": 0.861,
                 "oppRzDefFactor": 0.917,
                 "oppRzTdRateAllowed": 0.1657,
@@ -38652,7 +38707,7 @@
                 "status": "questionable",
                 "statusRaw": "Questionable",
                 "detail": "Knee",
-                "note": "Ferguson (knee/ankle) was a non-participant in Thursday's practice, Jon Machota of The Athletic reports.",
+                "note": "Ferguson (knee/ankle) didn't take part in Friday's practice, Tommy Yarrish of the Cowboys' official site reports.",
                 "factor": 0.85
               },
               "inputs": {
@@ -38708,7 +38763,7 @@
                 "status": "active",
                 "statusRaw": "Active",
                 "detail": "active",
-                "note": "Horton played five offensive snaps and didn't show up in the box score otherwise during the Seahawks' 20-17 loss to the 49ers on Sunday.",
+                "note": "Offensive coordinator Brian Fleurry told reporters Friday that Horton will take on an increased role in the Seahawks' offense moving forward, Bob Condotta of The Seattle Times reports.",
                 "factor": 1
               },
               "inputs": {
@@ -38820,7 +38875,7 @@
                 "status": "questionable",
                 "statusRaw": "Questionable",
                 "detail": "Knee",
-                "note": "Price (knee) was a limited participant in Thursday's practice, John Boyle of the Seahawks' official site reports.",
+                "note": "Price (knee) didn't participate in Friday's practice, John Boyle of the Seahawks' official site reports.",
                 "factor": 0.85
               },
               "inputs": {
@@ -39153,10 +39208,10 @@
               "dataConfidence": "full",
               "isRookie": false,
               "availability": {
-                "status": "active",
-                "statusRaw": "Active",
-                "detail": "active",
-                "note": "Prescott completed 19 of 28 passes for 291 yards and two touchdowns with one interception in Thursday's 39-38 loss to the Eagles. He added 19 yards and a TD on two carries.",
+                "status": "unconfirmed",
+                "statusRaw": null,
+                "detail": null,
+                "note": null,
                 "factor": 1
               },
               "inputs": {
@@ -39212,7 +39267,7 @@
                 "status": "questionable",
                 "statusRaw": "Questionable",
                 "detail": "Hip",
-                "note": "Kupp (hip) was a limited participant at practice Thursday, John Boyle of the Seahawks' official site reports.",
+                "note": "Kupp (hip) did not participate in Friday's practice, John Boyle of the Seahawks' official site reports.",
                 "factor": 0.85
               },
               "inputs": {
@@ -39507,62 +39562,6 @@
                 "oppRzDefIndex": 1.167,
                 "oppRzDefFactor": 1.1,
                 "oppRzTdRateAllowed": 0.2245,
-                "sampleYear": 2025,
-                "rosterYear": 2026
-              },
-              "oddsAvailable": false
-            }
-          }
-        },
-        {
-          "gsisId": "00-0037563",
-          "espnId": "4240603",
-          "name": "Malik Davis",
-          "team": "DAL",
-          "position": "RB",
-          "depth": "RB",
-          "jersey": "20",
-          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/zvranxxyt8qeihn8c2q9",
-          "depthRank": 3,
-          "yearsExp": 4,
-          "isRookie": false,
-          "prevTeam": "DAL",
-          "teamChanged": false,
-          "stats": {
-            "snapShare": 0.208,
-            "gamesPlayed": 10,
-            "rzTargets": 0,
-            "rzCarries": 8,
-            "tds": 2,
-            "statsSeason": 2025
-          },
-          "opponent": "SEA",
-          "props": {
-            "atd": {
-              "probability": 0.0691,
-              "grade": "F",
-              "gradeLabel": "Avoid",
-              "dataConfidence": "full",
-              "isRookie": false,
-              "availability": {
-                "status": "unconfirmed",
-                "statusRaw": null,
-                "detail": null,
-                "note": null,
-                "factor": 1
-              },
-              "inputs": {
-                "tdRate": 0.2,
-                "rzPerGame": 0.8,
-                "snapShare": 0.208,
-                "gamesPlayed": 10,
-                "depthRank": 3,
-                "roleFactor": 0.3,
-                "roleSource": "depth-2026",
-                "historyFactor": 1,
-                "oppRzDefIndex": 0.835,
-                "oppRzDefFactor": 0.901,
-                "oppRzTdRateAllowed": 0.1607,
                 "sampleYear": 2025,
                 "rosterYear": 2026
               },
@@ -40075,62 +40074,6 @@
           }
         },
         {
-          "gsisId": "00-0040930",
-          "espnId": "4808759",
-          "name": "Camden Brown",
-          "team": "DAL",
-          "position": "WR",
-          "depth": "WR",
-          "jersey": "80",
-          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/tvoztpalnmmattxhdaoa",
-          "depthRank": 6,
-          "yearsExp": 0,
-          "isRookie": true,
-          "prevTeam": null,
-          "teamChanged": false,
-          "stats": {
-            "snapShare": 0,
-            "gamesPlayed": 0,
-            "rzTargets": 0,
-            "rzCarries": 0,
-            "tds": 0,
-            "statsSeason": null
-          },
-          "opponent": "SEA",
-          "props": {
-            "atd": {
-              "probability": 0.0401,
-              "grade": "F",
-              "gradeLabel": "Avoid",
-              "dataConfidence": "rookie",
-              "isRookie": true,
-              "availability": {
-                "status": "active",
-                "statusRaw": "Active",
-                "detail": "active",
-                "note": "Brown caught his lone target for 19 yards in Thursday's loss to the Eagles.",
-                "factor": 1
-              },
-              "inputs": {
-                "tdRate": 0,
-                "rzPerGame": 0,
-                "snapShare": 0,
-                "gamesPlayed": 0,
-                "depthRank": 6,
-                "roleFactor": 0.22,
-                "roleSource": "depth-2026",
-                "historyFactor": 0.92,
-                "oppRzDefIndex": 0.835,
-                "oppRzDefFactor": 0.901,
-                "oppRzTdRateAllowed": 0.1607,
-                "sampleYear": 2025,
-                "rosterYear": 2026
-              },
-              "oddsAvailable": false
-            }
-          }
-        },
-        {
           "gsisId": "00-0040934",
           "espnId": "4685409",
           "name": "Jordan Hudson",
@@ -40299,13 +40242,69 @@
           }
         },
         {
+          "gsisId": "00-0040930",
+          "espnId": "4808759",
+          "name": "Camden Brown",
+          "team": "DAL",
+          "position": "WR",
+          "depth": "WR",
+          "jersey": "80",
+          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/tvoztpalnmmattxhdaoa",
+          "depthRank": 6,
+          "yearsExp": 0,
+          "isRookie": true,
+          "prevTeam": null,
+          "teamChanged": false,
+          "stats": {
+            "snapShare": 0,
+            "gamesPlayed": 0,
+            "rzTargets": 0,
+            "rzCarries": 0,
+            "tds": 0,
+            "statsSeason": null
+          },
+          "opponent": "SEA",
+          "props": {
+            "atd": {
+              "probability": 0.0341,
+              "grade": "F",
+              "gradeLabel": "Avoid",
+              "dataConfidence": "rookie",
+              "isRookie": true,
+              "availability": {
+                "status": "questionable",
+                "statusRaw": "Questionable",
+                "detail": "Illness",
+                "note": "questionable",
+                "factor": 0.85
+              },
+              "inputs": {
+                "tdRate": 0,
+                "rzPerGame": 0,
+                "snapShare": 0,
+                "gamesPlayed": 0,
+                "depthRank": 6,
+                "roleFactor": 0.22,
+                "roleSource": "depth-2026",
+                "historyFactor": 0.92,
+                "oppRzDefIndex": 0.835,
+                "oppRzDefFactor": 0.901,
+                "oppRzTdRateAllowed": 0.1607,
+                "sampleYear": 2025,
+                "rosterYear": 2026
+              },
+              "oddsAvailable": false
+            }
+          }
+        },
+        {
           "gsisId": "00-0034272",
           "espnId": "3051738",
           "name": "Marquez Valdes-Scantling",
           "team": "DAL",
           "position": "WR",
           "depth": "WR",
-          "jersey": "13",
+          "jersey": "85",
           "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/xkdli55uvkkffiq6fwnu",
           "depthRank": 5,
           "yearsExp": 8,
@@ -41027,6 +41026,62 @@
           }
         },
         {
+          "gsisId": "00-0033319",
+          "espnId": "3059989",
+          "name": "Nick Mullens",
+          "team": "SEA",
+          "position": "QB",
+          "depth": "QB",
+          "jersey": "17",
+          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/haxwyajgngz6quuyqg19",
+          "depthRank": 3,
+          "yearsExp": 9,
+          "isRookie": false,
+          "prevTeam": "JAX",
+          "teamChanged": true,
+          "stats": {
+            "snapShare": 0.112,
+            "gamesPlayed": 5,
+            "rzTargets": 0,
+            "rzCarries": 0,
+            "tds": 0,
+            "statsSeason": 2025
+          },
+          "opponent": "DAL",
+          "props": {
+            "atd": {
+              "probability": 0.0102,
+              "grade": "F",
+              "gradeLabel": "Avoid",
+              "dataConfidence": "full",
+              "isRookie": false,
+              "availability": {
+                "status": "active",
+                "statusRaw": "Active",
+                "detail": "active",
+                "note": "The Seahawks signed Mullens off the Jaguars' practice squad Wednesday, Tom Pelissero of Netflix reports.",
+                "factor": 1
+              },
+              "inputs": {
+                "tdRate": 0,
+                "rzPerGame": 0,
+                "snapShare": 0.112,
+                "gamesPlayed": 5,
+                "depthRank": 3,
+                "roleFactor": 0.1,
+                "roleSource": "depth-2026",
+                "historyFactor": 1,
+                "oppRzDefIndex": 1.167,
+                "oppRzDefFactor": 1.1,
+                "oppRzTdRateAllowed": 0.2245,
+                "sampleYear": 2025,
+                "rosterYear": 2026
+              },
+              "oddsAvailable": false
+            }
+          }
+        },
+        {
           "gsisId": "00-0038547",
           "espnId": "4372096",
           "name": "Luke Schoonmaker",
@@ -41075,62 +41130,6 @@
                 "oppRzDefIndex": 0.835,
                 "oppRzDefFactor": 0.901,
                 "oppRzTdRateAllowed": 0.1607,
-                "sampleYear": 2025,
-                "rosterYear": 2026
-              },
-              "oddsAvailable": false
-            }
-          }
-        },
-        {
-          "gsisId": "00-0038658",
-          "espnId": "4361182",
-          "name": "Adrian Martinez",
-          "team": "SEA",
-          "position": "QB",
-          "depth": "QB",
-          "jersey": "9",
-          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/w0ehlpfwk70tqpswllwv",
-          "depthRank": 4,
-          "yearsExp": 3,
-          "isRookie": false,
-          "prevTeam": "SF",
-          "teamChanged": true,
-          "stats": {
-            "snapShare": 0,
-            "gamesPlayed": 0,
-            "rzTargets": 0,
-            "rzCarries": 0,
-            "tds": 0,
-            "statsSeason": null
-          },
-          "opponent": "DAL",
-          "props": {
-            "atd": {
-              "probability": 0.0091,
-              "grade": "F",
-              "gradeLabel": "Avoid",
-              "dataConfidence": "no-history",
-              "isRookie": false,
-              "availability": {
-                "status": "unconfirmed",
-                "statusRaw": null,
-                "detail": null,
-                "note": null,
-                "factor": 1
-              },
-              "inputs": {
-                "tdRate": 0,
-                "rzPerGame": 0,
-                "snapShare": 0,
-                "gamesPlayed": 0,
-                "depthRank": 4,
-                "roleFactor": 0.1,
-                "roleSource": "depth-2026",
-                "historyFactor": 0.55,
-                "oppRzDefIndex": 1.167,
-                "oppRzDefFactor": 1.1,
-                "oppRzTdRateAllowed": 0.2245,
                 "sampleYear": 2025,
                 "rosterYear": 2026
               },
@@ -41307,6 +41306,62 @@
           }
         },
         {
+          "gsisId": "00-0037563",
+          "espnId": "4240603",
+          "name": "Malik Davis",
+          "team": "DAL",
+          "position": "RB",
+          "depth": "RB",
+          "jersey": "20",
+          "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/zvranxxyt8qeihn8c2q9",
+          "depthRank": 3,
+          "yearsExp": 4,
+          "isRookie": false,
+          "prevTeam": "DAL",
+          "teamChanged": false,
+          "stats": {
+            "snapShare": 0.208,
+            "gamesPlayed": 10,
+            "rzTargets": 0,
+            "rzCarries": 8,
+            "tds": 2,
+            "statsSeason": 2025
+          },
+          "opponent": "SEA",
+          "props": {
+            "atd": {
+              "probability": 0,
+              "grade": "F",
+              "gradeLabel": "Out",
+              "dataConfidence": "full",
+              "isRookie": false,
+              "availability": {
+                "status": "out",
+                "statusRaw": "Injured Reserve",
+                "detail": "Hip",
+                "note": "Davis is progressing in his recovery from the season-ending non-contact hip injury he suffered during practice back in September, Patrik Walker of the Cowboys' official site reports.",
+                "factor": 0
+              },
+              "inputs": {
+                "tdRate": 0.2,
+                "rzPerGame": 0.8,
+                "snapShare": 0.208,
+                "gamesPlayed": 10,
+                "depthRank": 3,
+                "roleFactor": 0.3,
+                "roleSource": "depth-2026",
+                "historyFactor": 1,
+                "oppRzDefIndex": 0.835,
+                "oppRzDefFactor": 0.901,
+                "oppRzTdRateAllowed": 0.1607,
+                "sampleYear": 2025,
+                "rosterYear": 2026
+              },
+              "oddsAvailable": false
+            }
+          }
+        },
+        {
           "gsisId": "00-0037801",
           "espnId": "3676833",
           "name": "KaVontae Turpin",
@@ -41340,7 +41395,7 @@
                 "status": "out",
                 "statusRaw": "Out",
                 "detail": "Toe",
-                "note": "out",
+                "note": "Turpin (toe) has been ruled out for Monday's game against the Seahawks, Calvin Watkins of The Dallas Morning News reports.",
                 "factor": 0
               },
               "inputs": {
